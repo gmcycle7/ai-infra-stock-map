@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T09:30:01.821Z",
+  "fetchedAt": "2026-12-14T09:54:27.090Z",
   "historyDays": 730,
   "quotes": {
     "nvidia": {
@@ -12,10 +12,10 @@
       "priceAsOf": null,
       "marketCap": 3060719943680,
       "trailingPE": 13.6981735,
-      "forwardPE": 7.658668,
+      "forwardPE": 7.6634364,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 123.88,
-      "targetMean": 233.15932,
+      "targetMean": 232.59035,
       "targetHigh": 350,
       "targetLow": 135,
       "targetMedian": 230,
@@ -47,10 +47,6 @@
       "insiderNetTxnCount": 7,
       "insiderNetShares": -4476505,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 134.25
-        },
         {
           "d": "2024-12-16",
           "c": 132
@@ -2095,10 +2091,6 @@
       "insiderNetShares": -160005,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 126.91
-        },
-        {
           "d": "2024-12-16",
           "c": 126.69
         },
@@ -4106,7 +4098,7 @@
       "priceAsOf": null,
       "marketCap": 290464759808,
       "trailingPE": null,
-      "forwardPE": 30.559921,
+      "forwardPE": 30.507889,
       "fiftyTwoWeekHigh": 142.35,
       "fiftyTwoWeekLow": 34.95,
       "targetMean": 88.71429,
@@ -4141,10 +4133,6 @@
       "insiderNetTxnCount": 2,
       "insiderNetShares": 255263,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 20.34
-        },
         {
           "d": "2024-12-16",
           "c": 20.83
@@ -6152,8 +6140,8 @@
       "changePercent": 8.72125,
       "priceAsOf": null,
       "marketCap": 1674589372416,
-      "trailingPE": 44.517765,
-      "forwardPE": 18.190378,
+      "trailingPE": 37.679913,
+      "forwardPE": 11.41652,
       "fiftyTwoWeekHigh": 495,
       "fiftyTwoWeekLow": 278,
       "targetMean": 503.98,
@@ -6174,7 +6162,7 @@
       "totalCash": 28623998976,
       "freeCashflow": 32387999744,
       "pegRatio": 0.86,
-      "priceToBook": 16.799156,
+      "priceToBook": 14.90356,
       "beta": 1.503,
       "dividendYield": 0.0082,
       "enterpriseValue": 1705072263168,
@@ -6185,13 +6173,9 @@
       "shortPercentOfFloat": 0.0128999995,
       "shortRatio": 1.86,
       "sharesShort": 60409816,
-      "insiderNetTxnCount": -7,
-      "insiderNetShares": -740885,
+      "insiderNetTxnCount": -6,
+      "insiderNetShares": -732733,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 224.8
-        },
         {
           "d": "2024-12-16",
           "c": 250
@@ -8199,8 +8183,8 @@
       "changePercent": 2.5418491,
       "priceAsOf": null,
       "marketCap": 133970722816,
-      "trailingPE": 46.229813,
-      "forwardPE": 17.00709,
+      "trailingPE": 93.0375,
+      "forwardPE": 17.202606,
       "fiftyTwoWeekHigh": 329.88,
       "fiftyTwoWeekLow": 70.69,
       "targetMean": 254.33058,
@@ -8221,7 +8205,7 @@
       "totalCash": 3921999872,
       "freeCashflow": 1574537472,
       "pegRatio": 17.13,
-      "priceToBook": 8.815065,
+      "priceToBook": 6.855485,
       "beta": 2.396,
       "dividendYield": 0.0016,
       "enterpriseValue": 132103151616,
@@ -8235,10 +8219,6 @@
       "insiderNetTxnCount": -11,
       "insiderNetShares": -91263,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 120.77
-        },
         {
           "d": "2024-12-16",
           "c": 124.78
@@ -10240,14 +10220,14 @@
     "alchip": {
       "symbol": "3661.TW",
       "currency": "TWD",
-      "price": 3765,
-      "previousClose": 4160,
-      "change": -395,
-      "changePercent": -9.495192,
+      "price": 4040,
+      "previousClose": 3765,
+      "change": 275,
+      "changePercent": 7.304117,
       "priceAsOf": null,
-      "marketCap": 325107744768,
-      "trailingPE": 41.879868,
-      "forwardPE": 18.081991,
+      "marketCap": 348853993472,
+      "trailingPE": 44.93882,
+      "forwardPE": 19.405956,
       "fiftyTwoWeekHigh": 5640,
       "fiftyTwoWeekLow": 2480,
       "targetMean": 5511.2354,
@@ -10268,7 +10248,7 @@
       "totalCash": 37240147968,
       "freeCashflow": -20998344704,
       "pegRatio": 1.14,
-      "priceToBook": 5.1011906,
+      "priceToBook": 5.473788,
       "beta": 1.339,
       "dividendYield": 0.0087,
       "enterpriseValue": 288201703424,
@@ -10282,10 +10262,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 2900
-        },
         {
           "d": "2024-12-16",
           "c": 3020
@@ -12217,20 +12193,24 @@
         {
           "d": "2026-12-11",
           "c": 3765
+        },
+        {
+          "d": "2026-12-14",
+          "c": 4040
         }
       ]
     },
     "guc": {
       "symbol": "3443.TW",
       "currency": "TWD",
-      "price": 5915,
-      "previousClose": 6570,
-      "change": -655,
-      "changePercent": -9.969559,
+      "price": 5985,
+      "previousClose": 5915,
+      "change": 70,
+      "changePercent": 1.183432,
       "priceAsOf": null,
-      "marketCap": 792675090432,
-      "trailingPE": 119.68839,
-      "forwardPE": 40.8996,
+      "marketCap": 802055847936,
+      "trailingPE": 121.10482,
+      "forwardPE": 41.38362,
       "fiftyTwoWeekHigh": 8750,
       "fiftyTwoWeekLow": 1970,
       "targetMean": 8382.7,
@@ -12251,7 +12231,7 @@
       "totalCash": 9485975552,
       "freeCashflow": 324126240,
       "pegRatio": 3.55,
-      "priceToBook": 50.390602,
+      "priceToBook": 50.98694,
       "beta": 1.831,
       "dividendYield": 0.0034,
       "enterpriseValue": 783600386048,
@@ -12265,10 +12245,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1325
-        },
         {
           "d": "2024-12-16",
           "c": 1365
@@ -14200,20 +14176,24 @@
         {
           "d": "2026-12-11",
           "c": 5915
+        },
+        {
+          "d": "2026-12-14",
+          "c": 5985
         }
       ]
     },
     "mediatek": {
       "symbol": "2454.TW",
       "currency": "TWD",
-      "price": 3485,
-      "previousClose": 3795,
-      "change": -310,
-      "changePercent": -8.168643,
+      "price": 3450,
+      "previousClose": 3485,
+      "change": -35,
+      "changePercent": -1.0043042,
       "priceAsOf": null,
-      "marketCap": 5565997645824,
-      "trailingPE": 56.02894,
-      "forwardPE": 22.533716,
+      "marketCap": 5510098059264,
+      "trailingPE": 55.466236,
+      "forwardPE": 22.305769,
       "fiftyTwoWeekHigh": 5480,
       "fiftyTwoWeekLow": 1380,
       "targetMean": 6126.115,
@@ -14234,7 +14214,7 @@
       "totalCash": 278319562752,
       "freeCashflow": 10728997888,
       "pegRatio": 107.21,
-      "priceToBook": 11.959137,
+      "priceToBook": 11.83903,
       "beta": 2.032,
       "dividendYield": 0.0154,
       "enterpriseValue": 5459308183552,
@@ -14248,10 +14228,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1410
-        },
         {
           "d": "2024-12-16",
           "c": 1385
@@ -16183,6 +16159,10 @@
         {
           "d": "2026-12-11",
           "c": 3485
+        },
+        {
+          "d": "2026-12-14",
+          "c": 3450
         }
       ]
     },
@@ -16196,10 +16176,10 @@
       "priceAsOf": null,
       "marketCap": 858861535232,
       "trailingPE": 10.180949,
-      "forwardPE": 3.716985,
+      "forwardPE": 3.7257898,
       "fiftyTwoWeekHigh": 1255,
       "fiftyTwoWeekLow": 221.69,
-      "targetMean": 1420.5778,
+      "targetMean": 1417.9111,
       "targetHigh": 3000,
       "targetLow": 361,
       "targetMedian": 1500,
@@ -16231,10 +16211,6 @@
       "insiderNetTxnCount": -10,
       "insiderNetShares": -205721,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 102.5
-        },
         {
           "d": "2024-12-16",
           "c": 108.26
@@ -18236,12 +18212,12 @@
     "skhynix": {
       "symbol": "000660.KS",
       "currency": "KRW",
-      "price": 1165000,
-      "previousClose": 1268000,
-      "change": -103000,
-      "changePercent": -8.123028,
+      "price": 1191000,
+      "previousClose": 1165000,
+      "change": 26000,
+      "changePercent": 2.2317595,
       "priceAsOf": null,
-      "marketCap": 821526915973120,
+      "marketCap": 839861393162240,
       "trailingPE": null,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 2987000,
@@ -18278,10 +18254,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 175500
-        },
         {
           "d": "2024-12-16",
           "c": 179300
@@ -20213,18 +20185,22 @@
         {
           "d": "2026-12-11",
           "c": 1165000
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1191000
         }
       ]
     },
     "samsung": {
       "symbol": "005930.KS",
       "currency": "KRW",
-      "price": 175900,
-      "previousClose": 186900,
-      "change": -11000,
-      "changePercent": -5.8855,
+      "price": 175500,
+      "previousClose": 175900,
+      "change": -400,
+      "changePercent": -0.22740194,
       "priceAsOf": null,
-      "marketCap": 1145448047837184,
+      "marketCap": 1142843284389888,
       "trailingPE": null,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 374500,
@@ -20261,10 +20237,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 56100
-        },
         {
           "d": "2024-12-16",
           "c": 55600
@@ -22196,20 +22168,24 @@
         {
           "d": "2026-12-11",
           "c": 175900
+        },
+        {
+          "d": "2026-12-14",
+          "c": 175500
         }
       ]
     },
     "nanya": {
       "symbol": "2408.TW",
       "currency": "TWD",
-      "price": 303,
-      "previousClose": 325,
-      "change": -22,
-      "changePercent": -6.769231,
+      "price": 286.5,
+      "previousClose": 303,
+      "change": -16.5,
+      "changePercent": -5.4455442,
       "priceAsOf": null,
-      "marketCap": 1045412380672,
-      "trailingPE": 5.9622197,
-      "forwardPE": 2.4600465,
+      "marketCap": 988484009984,
+      "trailingPE": 5.637544,
+      "forwardPE": 2.3260894,
       "fiftyTwoWeekHigh": 569,
       "fiftyTwoWeekLow": 154.5,
       "targetMean": 596.1429,
@@ -22230,7 +22206,7 @@
       "totalCash": 289927659520,
       "freeCashflow": 137141190656,
       "pegRatio": 0.11,
-      "priceToBook": 2.546347,
+      "priceToBook": 2.4076843,
       "beta": 2.122,
       "dividendYield": 0.0044,
       "enterpriseValue": 778196877312,
@@ -22244,10 +22220,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 29.4
-        },
         {
           "d": "2024-12-16",
           "c": 28.8
@@ -24179,20 +24151,24 @@
         {
           "d": "2026-12-11",
           "c": 303
+        },
+        {
+          "d": "2026-12-14",
+          "c": 286.5
         }
       ]
     },
     "winbond": {
       "symbol": "2344.TW",
       "currency": "TWD",
-      "price": 101,
-      "previousClose": 109,
-      "change": -8,
-      "changePercent": -7.3394494,
+      "price": 96.4,
+      "previousClose": 101,
+      "change": -4.5999985,
+      "changePercent": -4.554454,
       "priceAsOf": null,
-      "marketCap": 454500024320,
-      "trailingPE": 6.5969954,
-      "forwardPE": 2.0110683,
+      "marketCap": 433800019968,
+      "trailingPE": 6.025,
+      "forwardPE": 1.9194752,
       "fiftyTwoWeekHigh": 233.5,
       "fiftyTwoWeekLow": 68.8,
       "targetMean": 219.625,
@@ -24213,7 +24189,7 @@
       "totalCash": 88107999232,
       "freeCashflow": 37413142528,
       "pegRatio": 0.14,
-      "priceToBook": 2.19384,
+      "priceToBook": 2.0939226,
       "beta": 2.16,
       "dividendYield": 0.0248,
       "enterpriseValue": 438370172928,
@@ -24227,10 +24203,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 15
-        },
         {
           "d": "2024-12-16",
           "c": 14.45
@@ -26162,20 +26134,24 @@
         {
           "d": "2026-12-11",
           "c": 101
+        },
+        {
+          "d": "2026-12-14",
+          "c": 96.4
         }
       ]
     },
     "tsmc": {
       "symbol": "2330.TW",
       "currency": "TWD",
-      "price": 2010,
-      "previousClose": 2110,
-      "change": -100,
-      "changePercent": -4.7393365,
+      "price": 2050,
+      "previousClose": 2010,
+      "change": 40,
+      "changePercent": 1.9900497,
       "priceAsOf": null,
-      "marketCap": 52124054454272,
-      "trailingPE": 20.621729,
-      "forwardPE": 13.404197,
+      "marketCap": 53161351970816,
+      "trailingPE": 21.032112,
+      "forwardPE": 13.670947,
       "fiftyTwoWeekHigh": 2590,
       "fiftyTwoWeekLow": 1415,
       "targetMean": 3417,
@@ -26196,7 +26172,7 @@
       "totalCash": 4016968302592,
       "freeCashflow": 1042594725888,
       "pegRatio": 0.59,
-      "priceToBook": 7.448528,
+      "priceToBook": 7.596757,
       "beta": 1.236,
       "dividendYield": 0.0128999995,
       "enterpriseValue": 49222153928704,
@@ -26210,10 +26186,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1065
-        },
         {
           "d": "2024-12-16",
           "c": 1085
@@ -28145,6 +28117,10 @@
         {
           "d": "2026-12-11",
           "c": 2010
+        },
+        {
+          "d": "2026-12-14",
+          "c": 2050
         }
       ]
     },
@@ -28161,10 +28137,10 @@
       "forwardPE": 20.512772,
       "fiftyTwoWeekHigh": 1999.96,
       "fiftyTwoWeekLow": 1010.01,
-      "targetMean": 2066.925,
-      "targetHigh": 2857.6917,
-      "targetLow": 834.8333,
-      "targetMedian": 2140.628,
+      "targetMean": 2062.2517,
+      "targetHigh": 2851.2305,
+      "targetLow": 832.94574,
+      "targetMedian": 2135.788,
       "recommendationMean": 1.36585,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 16,
@@ -28193,10 +28169,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 718.58
-        },
         {
           "d": "2024-12-16",
           "c": 722.38
@@ -30208,7 +30180,7 @@
       "forwardPE": 12.426273,
       "fiftyTwoWeekHigh": 739.67,
       "fiftyTwoWeekLow": 246.92,
-      "targetMean": 555.5714,
+      "targetMean": 553.82855,
       "targetHigh": 900,
       "targetLow": 370,
       "targetMedian": 560,
@@ -30219,19 +30191,19 @@
       "grossMargin": 0.49988,
       "operatingMargin": 0.32944,
       "revenueGrowthYoY": 0.531,
-      "earningsGrowthYoY": 0.431,
+      "earningsGrowthYoY": 0.433,
       "returnOnEquity": 0.4337,
       "returnOnAssets": 0.17363001,
-      "totalDebt": 6531999744,
+      "totalDebt": 7306999808,
       "totalCash": 9338999808,
-      "freeCashflow": 2520250112,
+      "freeCashflow": 2394249984,
       "pegRatio": 1.69,
-      "priceToBook": 9.412533,
+      "priceToBook": 9.376928,
       "beta": 1.711,
       "dividendYield": 0.0068,
-      "enterpriseValue": 242919915520,
-      "enterpriseToRevenue": 7.052,
-      "enterpriseToEbitda": 20.381,
+      "enterpriseValue": 241875222528,
+      "enterpriseToRevenue": 7.022,
+      "enterpriseToEbitda": 20.293,
       "heldPercentInsiders": 0.0037200002,
       "heldPercentInstitutions": 0.85123,
       "shortPercentOfFloat": 0.0277,
@@ -30240,10 +30212,6 @@
       "insiderNetTxnCount": -3,
       "insiderNetShares": -97266,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 169.35
-        },
         {
           "d": "2024-12-16",
           "c": 169.41
@@ -32252,7 +32220,7 @@
       "priceAsOf": null,
       "marketCap": 227536486400,
       "trailingPE": 27.14605,
-      "forwardPE": 14.842247,
+      "forwardPE": 14.8680525,
       "fiftyTwoWeekHigh": 438.5,
       "fiftyTwoWeekLow": 153.6,
       "targetMean": 352.06668,
@@ -32287,10 +32255,6 @@
       "insiderNetTxnCount": 5,
       "insiderNetShares": -44346,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 76.26
-        },
         {
           "d": "2024-12-16",
           "c": 77.83
@@ -34335,10 +34299,6 @@
       "insiderNetShares": 534570,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 65.376
-        },
-        {
           "d": "2024-12-16",
           "c": 65.613
         },
@@ -36339,14 +36299,14 @@
     "ase": {
       "symbol": "3711.TW",
       "currency": "TWD",
-      "price": 490,
-      "previousClose": 536,
-      "change": -46,
-      "changePercent": -8.582089,
+      "price": 504,
+      "previousClose": 490,
+      "change": 14,
+      "changePercent": 2.857143,
       "priceAsOf": null,
-      "marketCap": 2163422265344,
-      "trailingPE": 30.472637,
-      "forwardPE": 14.439203,
+      "marketCap": 2225234247680,
+      "trailingPE": 30.694275,
+      "forwardPE": 14.851752,
       "fiftyTwoWeekHigh": 765,
       "fiftyTwoWeekLow": 219.5,
       "targetMean": 829.6842,
@@ -36367,7 +36327,7 @@
       "totalCash": 107937800192,
       "freeCashflow": -166852001792,
       "pegRatio": 1.79,
-      "priceToBook": 5.1167455,
+      "priceToBook": 5.262938,
       "beta": 1.548,
       "dividendYield": 0.0134000005,
       "enterpriseValue": 2482966888448,
@@ -36381,10 +36341,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 158.5
-        },
         {
           "d": "2024-12-16",
           "c": 160.5
@@ -38316,20 +38272,24 @@
         {
           "d": "2026-12-11",
           "c": 490
+        },
+        {
+          "d": "2026-12-14",
+          "c": 504
         }
       ]
     },
     "kyec": {
       "symbol": "2449.TW",
       "currency": "TWD",
-      "price": 163.5,
-      "previousClose": 180,
-      "change": -16.5,
-      "changePercent": -9.166667,
+      "price": 159,
+      "previousClose": 163.5,
+      "change": -4.5,
+      "changePercent": -2.7522936,
       "priceAsOf": null,
-      "marketCap": 209914707968,
-      "trailingPE": 21.8,
-      "forwardPE": 12.070875,
+      "marketCap": 204137234432,
+      "trailingPE": 21.2,
+      "forwardPE": 11.738648,
       "fiftyTwoWeekHigh": 350,
       "fiftyTwoWeekLow": 146,
       "targetMean": 316.15125,
@@ -38350,7 +38310,7 @@
       "totalCash": 17744357376,
       "freeCashflow": -12710421504,
       "pegRatio": 1.2,
-      "priceToBook": 3.1942327,
+      "priceToBook": 3.106318,
       "beta": 1.12,
       "dividendYield": 0.0061000003,
       "enterpriseValue": 246053027840,
@@ -38364,10 +38324,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 113.3333
-        },
         {
           "d": "2024-12-16",
           "c": 106.1905
@@ -40299,20 +40255,24 @@
         {
           "d": "2026-12-11",
           "c": 163.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 159
         }
       ]
     },
     "unimicron": {
       "symbol": "3037.TW",
       "currency": "TWD",
-      "price": 604,
-      "previousClose": 671,
-      "change": -67,
-      "changePercent": -9.985097,
+      "price": 605,
+      "previousClose": 604,
+      "change": 1,
+      "changePercent": 0.16556291,
       "priceAsOf": null,
-      "marketCap": 992265175040,
-      "trailingPE": 30.215107,
-      "forwardPE": 13.8668585,
+      "marketCap": 993908031488,
+      "trailingPE": 30.265133,
+      "forwardPE": 13.889816,
       "fiftyTwoWeekHigh": 1420,
       "fiftyTwoWeekLow": 204.5,
       "targetMean": 1348.0555,
@@ -40333,7 +40293,7 @@
       "totalCash": 159720161280,
       "freeCashflow": 6028634112,
       "pegRatio": 1.27,
-      "priceToBook": 5.5803986,
+      "priceToBook": 5.5896373,
       "beta": 2.428,
       "dividendYield": 0.0033000002,
       "enterpriseValue": 886921363456,
@@ -40347,10 +40307,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 141.5
-        },
         {
           "d": "2024-12-16",
           "c": 137.5
@@ -42282,20 +42238,24 @@
         {
           "d": "2026-12-11",
           "c": 604
+        },
+        {
+          "d": "2026-12-14",
+          "c": 605
         }
       ]
     },
     "nanyapcb": {
       "symbol": "8046.TW",
       "currency": "TWD",
-      "price": 553,
-      "previousClose": 614,
-      "change": -61,
-      "changePercent": -9.934854,
+      "price": 516,
+      "previousClose": 553,
+      "change": -37,
+      "changePercent": -6.690778,
       "priceAsOf": null,
-      "marketCap": 357329534976,
-      "trailingPE": 44.27542,
-      "forwardPE": 10.3216915,
+      "marketCap": 333421412352,
+      "trailingPE": 41.31305,
+      "forwardPE": 9.63109,
       "fiftyTwoWeekHigh": 1560,
       "fiftyTwoWeekLow": 232,
       "targetMean": 1733.9286,
@@ -42316,7 +42276,7 @@
       "totalCash": 11160130560,
       "freeCashflow": 5432603648,
       "pegRatio": 0.06,
-      "priceToBook": 6.7609696,
+      "priceToBook": 6.3086085,
       "beta": 2.243,
       "dividendYield": 0.0036000002,
       "enterpriseValue": 347997536256,
@@ -42330,10 +42290,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 105
-        },
         {
           "d": "2024-12-16",
           "c": 107
@@ -44265,6 +44221,10 @@
         {
           "d": "2026-12-11",
           "c": 553
+        },
+        {
+          "d": "2026-12-14",
+          "c": 516
         }
       ]
     },
@@ -44313,10 +44273,6 @@
       "insiderNetTxnCount": -6,
       "insiderNetShares": 859779,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 26.54
-        },
         {
           "d": "2024-12-16",
           "c": 26.98
@@ -46361,10 +46317,6 @@
       "insiderNetShares": -554656,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 58.62
-        },
-        {
           "d": "2024-12-16",
           "c": 58.35
         },
@@ -48408,10 +48360,6 @@
       "insiderNetShares": -7786932,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 112.37
-        },
-        {
           "d": "2024-12-16",
           "c": 116.53
         },
@@ -50412,14 +50360,14 @@
     "accton": {
       "symbol": "2345.TW",
       "currency": "TWD",
-      "price": 1535,
-      "previousClose": 1685,
-      "change": -150,
-      "changePercent": -8.902078,
+      "price": 1655,
+      "previousClose": 1535,
+      "change": 120,
+      "changePercent": 7.8175893,
       "priceAsOf": null,
-      "marketCap": 861245800448,
-      "trailingPE": 21.245674,
-      "forwardPE": 13.081063,
+      "marketCap": 928574472192,
+      "trailingPE": 22.906574,
+      "forwardPE": 14.103687,
       "fiftyTwoWeekHigh": 2825,
       "fiftyTwoWeekLow": 1090,
       "targetMean": 2948.4683,
@@ -50440,7 +50388,7 @@
       "totalCash": 36836954112,
       "freeCashflow": -24134862848,
       "pegRatio": 0.39,
-      "priceToBook": 10.460751,
+      "priceToBook": 11.278528,
       "beta": 0.619,
       "dividendYield": 0.0097,
       "enterpriseValue": 841454780416,
@@ -50454,10 +50402,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 746
-        },
         {
           "d": "2024-12-16",
           "c": 736
@@ -52389,6 +52333,10 @@
         {
           "d": "2026-12-11",
           "c": 1535
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1655
         }
       ]
     },
@@ -52402,7 +52350,7 @@
       "priceAsOf": null,
       "marketCap": 32696485888,
       "trailingPE": 73.94071,
-      "forwardPE": 25.86033,
+      "forwardPE": 25.847824,
       "fiftyTwoWeekHigh": 499.476,
       "fiftyTwoWeekLow": 97.89,
       "targetMean": 337.10123,
@@ -52437,10 +52385,6 @@
       "insiderNetTxnCount": -14,
       "insiderNetShares": -799800,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 132.14
-        },
         {
           "d": "2024-12-16",
           "c": 130.48
@@ -54485,10 +54429,6 @@
       "insiderNetShares": -766283,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 75.95
-        },
-        {
           "d": "2024-12-16",
           "c": 77.25
         },
@@ -56531,10 +56471,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -1143,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 508.28
-        },
         {
           "d": "2024-12-16",
           "c": 522.11
@@ -58583,14 +58519,14 @@
     "m31": {
       "symbol": "6643.TWO",
       "currency": "TWD",
-      "price": 293.5,
-      "previousClose": 313.5,
-      "change": -20,
-      "changePercent": -6.379585,
+      "price": 308.5,
+      "previousClose": 293.5,
+      "change": 15,
+      "changePercent": 5.1107326,
       "priceAsOf": null,
-      "marketCap": 12506962944,
-      "trailingPE": 196.97986,
-      "forwardPE": 36.955753,
+      "marketCap": 13146160128,
+      "trailingPE": 207.04698,
+      "forwardPE": 38.844463,
       "fiftyTwoWeekHigh": 730,
       "fiftyTwoWeekLow": 285.5,
       "targetMean": 455,
@@ -58611,7 +58547,7 @@
       "totalCash": 602326976,
       "freeCashflow": -130768248,
       "pegRatio": null,
-      "priceToBook": 6.001677,
+      "priceToBook": 6.3084064,
       "beta": 0.864,
       "dividendYield": 0.0041,
       "enterpriseValue": 11914592256,
@@ -58625,10 +58561,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 750
-        },
         {
           "d": "2024-12-16",
           "c": 783
@@ -60560,6 +60492,10 @@
         {
           "d": "2026-12-11",
           "c": 293.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 308.5
         }
       ]
     },
@@ -60608,10 +60544,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -177000,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 36.815
-        },
         {
           "d": "2024-12-16",
           "c": 37.675
@@ -62619,7 +62551,7 @@
       "changePercent": 3.63371,
       "priceAsOf": null,
       "marketCap": 59116527616,
-      "trailingPE": 18.711433,
+      "trailingPE": 18.62692,
       "forwardPE": 13.61438,
       "fiftyTwoWeekHigh": 252.56,
       "fiftyTwoWeekLow": 190.27,
@@ -62655,10 +62587,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 150.09
-        },
         {
           "d": "2024-12-16",
           "c": 149.95
@@ -64661,9 +64589,9 @@
       "symbol": "3533.TW",
       "currency": "TWD",
       "price": 1410,
-      "previousClose": 1555,
-      "change": -145,
-      "changePercent": -9.324759,
+      "previousClose": 1410,
+      "change": 0,
+      "changePercent": 0,
       "priceAsOf": null,
       "marketCap": 160364494848,
       "trailingPE": 17.954922,
@@ -64702,10 +64630,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1930
-        },
         {
           "d": "2024-12-16",
           "c": 1900
@@ -66637,20 +66561,24 @@
         {
           "d": "2026-12-11",
           "c": 1410
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1410
         }
       ]
     },
     "bizlink": {
       "symbol": "3665.TW",
       "currency": "TWD",
-      "price": 1295,
-      "previousClose": 1435,
-      "change": -140,
-      "changePercent": -9.756097,
+      "price": 1315,
+      "previousClose": 1295,
+      "change": 20,
+      "changePercent": 1.5444015,
       "priceAsOf": null,
-      "marketCap": 258454814720,
-      "trailingPE": 20.683598,
-      "forwardPE": 9.912818,
+      "marketCap": 262446399488,
+      "trailingPE": 21.003035,
+      "forwardPE": 10.065912,
       "fiftyTwoWeekHigh": 3010,
       "fiftyTwoWeekLow": 1240,
       "targetMean": 2726.6428,
@@ -66671,7 +66599,7 @@
       "totalCash": 16522204160,
       "freeCashflow": -687061632,
       "pegRatio": 0.6,
-      "priceToBook": 3.8575995,
+      "priceToBook": 3.9171765,
       "beta": 0.757,
       "dividendYield": 0.0119,
       "enterpriseValue": 273025368064,
@@ -66685,10 +66613,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 696.1198
-        },
         {
           "d": "2024-12-16",
           "c": 675.3254
@@ -68620,6 +68544,10 @@
         {
           "d": "2026-12-11",
           "c": 1295
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1315
         }
       ]
     },
@@ -68668,10 +68596,6 @@
       "insiderNetTxnCount": 14,
       "insiderNetShares": 318284,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 106.64
-        },
         {
           "d": "2024-12-16",
           "c": 107.85
@@ -70716,10 +70640,6 @@
       "insiderNetShares": 292322,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 92.92
-        },
-        {
           "d": "2024-12-16",
           "c": 93.18
         },
@@ -72726,7 +72646,7 @@
       "changePercent": 2.17925,
       "priceAsOf": null,
       "marketCap": 11890361344,
-      "trailingPE": 25.219696,
+      "trailingPE": 25.124527,
       "forwardPE": 13.870255,
       "fiftyTwoWeekHigh": 748.89,
       "fiftyTwoWeekLow": 264.25,
@@ -72762,10 +72682,6 @@
       "insiderNetTxnCount": 7,
       "insiderNetShares": 75456,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 247.86
-        },
         {
           "d": "2024-12-16",
           "c": 237.63
@@ -74806,13 +74722,9 @@
       "shortPercentOfFloat": 0.23,
       "shortRatio": 1.33,
       "sharesShort": 20197147,
-      "insiderNetTxnCount": -11,
-      "insiderNetShares": -107250,
+      "insiderNetTxnCount": -10,
+      "insiderNetShares": -66921,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 36.43
-        },
         {
           "d": "2024-12-16",
           "c": 35.09
@@ -76820,7 +76732,7 @@
       "changePercent": -3.5315194,
       "priceAsOf": null,
       "marketCap": 14226126848,
-      "trailingPE": 4.7015247,
+      "trailingPE": 4.552743,
       "forwardPE": 3.1072447,
       "fiftyTwoWeekHigh": 51.4,
       "fiftyTwoWeekLow": 19.48,
@@ -76856,10 +76768,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -398285,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 36.45
-        },
         {
           "d": "2024-12-16",
           "c": 33.44
@@ -78861,14 +78769,14 @@
     "wistron": {
       "symbol": "3231.TW",
       "currency": "TWD",
-      "price": 149,
-      "previousClose": 156.5,
-      "change": -7.5,
-      "changePercent": -4.792332,
+      "price": 146.5,
+      "previousClose": 149,
+      "change": -2.5,
+      "changePercent": -1.6778523,
       "priceAsOf": null,
-      "marketCap": 511046483968,
-      "trailingPE": 10.20548,
-      "forwardPE": 5.2376723,
+      "marketCap": 502471884800,
+      "trailingPE": 10.034246,
+      "forwardPE": 5.149792,
       "fiftyTwoWeekHigh": 206,
       "fiftyTwoWeekLow": 122.5,
       "targetMean": 294.125,
@@ -78889,7 +78797,7 @@
       "totalCash": 157560225792,
       "freeCashflow": -172990431232,
       "pegRatio": 0.25,
-      "priceToBook": 1.9164972,
+      "priceToBook": 1.8843412,
       "beta": 0.764,
       "dividendYield": 0.0369,
       "enterpriseValue": 991233966080,
@@ -78903,10 +78811,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 111.5
-        },
         {
           "d": "2024-12-16",
           "c": 106.5
@@ -80838,20 +80742,24 @@
         {
           "d": "2026-12-11",
           "c": 149
+        },
+        {
+          "d": "2026-12-14",
+          "c": 146.5
         }
       ]
     },
     "wiwynn": {
       "symbol": "6669.TW",
       "currency": "TWD",
-      "price": 1400,
-      "previousClose": 1480,
-      "change": -80,
-      "changePercent": -5.4054055,
+      "price": 1395,
+      "previousClose": 1400,
+      "change": -5,
+      "changePercent": -0.35714287,
       "priceAsOf": null,
-      "marketCap": 817636311040,
-      "trailingPE": 12.479943,
-      "forwardPE": 7.159053,
+      "marketCap": 814716157952,
+      "trailingPE": 12.435371,
+      "forwardPE": 7.133485,
       "fiftyTwoWeekHigh": 2875,
       "fiftyTwoWeekLow": 1102.9924,
       "targetMean": 2652.8164,
@@ -80872,7 +80780,7 @@
       "totalCash": 102602014720,
       "freeCashflow": -88797274112,
       "pegRatio": 0.27,
-      "priceToBook": 4.350853,
+      "priceToBook": 4.335314,
       "beta": 1.086,
       "dividendYield": 0.0346,
       "enterpriseValue": 899756457984,
@@ -80886,10 +80794,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 843.169
-        },
         {
           "d": "2024-12-16",
           "c": 838.1402
@@ -82821,20 +82725,24 @@
         {
           "d": "2026-12-11",
           "c": 1400
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1395
         }
       ]
     },
     "quanta": {
       "symbol": "2382.TW",
       "currency": "TWD",
-      "price": 261.5,
-      "previousClose": 268,
-      "change": -6.5,
-      "changePercent": -2.425373,
+      "price": 265,
+      "previousClose": 261.5,
+      "change": 3.5,
+      "changePercent": 1.3384321,
       "priceAsOf": null,
-      "marketCap": 1072024059904,
-      "trailingPE": 11.854034,
-      "forwardPE": 8.248553,
+      "marketCap": 1086372380672,
+      "trailingPE": 12.012693,
+      "forwardPE": 8.358954,
       "fiftyTwoWeekHigh": 438,
       "fiftyTwoWeekLow": 247.5,
       "targetMean": 391.85,
@@ -82855,7 +82763,7 @@
       "totalCash": 313105973248,
       "freeCashflow": -95049482240,
       "pegRatio": 0.53,
-      "priceToBook": 3.114875,
+      "priceToBook": 3.1565654,
       "beta": 0.755,
       "dividendYield": 0.059699997,
       "enterpriseValue": 1167946678272,
@@ -82869,10 +82777,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 285.5
-        },
         {
           "d": "2024-12-16",
           "c": 275
@@ -84804,20 +84708,24 @@
         {
           "d": "2026-12-11",
           "c": 261.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 265
         }
       ]
     },
     "inventec": {
       "symbol": "2356.TW",
       "currency": "TWD",
-      "price": 39.95,
-      "previousClose": 41.2,
-      "change": -1.25,
-      "changePercent": -3.0339806,
+      "price": 39.45,
+      "previousClose": 39.95,
+      "change": -0.5,
+      "changePercent": -1.2515645,
       "priceAsOf": null,
-      "marketCap": 143319629824,
-      "trailingPE": 12.642405,
-      "forwardPE": 9.743356,
+      "marketCap": 141525893120,
+      "trailingPE": 13.019802,
+      "forwardPE": 9.621411,
       "fiftyTwoWeekHigh": 88.6,
       "fiftyTwoWeekLow": 37.7,
       "targetMean": 58.85,
@@ -84838,7 +84746,7 @@
       "totalCash": 77608214528,
       "freeCashflow": -30682261504,
       "pegRatio": 1.03,
-      "priceToBook": 1.7740576,
+      "priceToBook": 1.7518541,
       "beta": 0.979,
       "dividendYield": 0.050100002,
       "enterpriseValue": 222355947520,
@@ -84852,10 +84760,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 49.6
-        },
         {
           "d": "2024-12-16",
           "c": 48.5
@@ -86787,20 +86691,24 @@
         {
           "d": "2026-12-11",
           "c": 39.95
+        },
+        {
+          "d": "2026-12-14",
+          "c": 39.45
         }
       ]
     },
     "foxconn": {
       "symbol": "2317.TW",
       "currency": "TWD",
-      "price": 206,
-      "previousClose": 213,
-      "change": -7,
-      "changePercent": -3.2863848,
+      "price": 209,
+      "previousClose": 206,
+      "change": 3,
+      "changePercent": 1.4563107,
       "priceAsOf": null,
-      "marketCap": 2899298222080,
-      "trailingPE": 12.545676,
-      "forwardPE": 8.454931,
+      "marketCap": 2941520969728,
+      "trailingPE": 12.72838,
+      "forwardPE": 8.578061,
       "fiftyTwoWeekHigh": 314,
       "fiftyTwoWeekLow": 187.5,
       "targetMean": 340.9,
@@ -86821,7 +86729,7 @@
       "totalCash": 1448538013696,
       "freeCashflow": -203723784192,
       "pegRatio": 1.22,
-      "priceToBook": 1.4645035,
+      "priceToBook": 1.4858313,
       "beta": 0.855,
       "dividendYield": 0.0348,
       "enterpriseValue": 3194199212032,
@@ -86835,10 +86743,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 186.5
-        },
         {
           "d": "2024-12-16",
           "c": 182
@@ -88770,6 +88674,10 @@
         {
           "d": "2026-12-11",
           "c": 206
+        },
+        {
+          "d": "2026-12-14",
+          "c": 209
         }
       ]
     },
@@ -88818,10 +88726,6 @@
       "insiderNetTxnCount": 11,
       "insiderNetShares": 3221,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 125.78
-        },
         {
           "d": "2024-12-16",
           "c": 125.97
@@ -90866,10 +90770,6 @@
       "insiderNetShares": -46641,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 608.44
-        },
-        {
           "d": "2024-12-16",
           "c": 628.62
         },
@@ -92913,10 +92813,6 @@
       "insiderNetShares": 4938,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 356.01
-        },
-        {
           "d": "2024-12-16",
           "c": 355.15
         },
@@ -94917,14 +94813,14 @@
     "delta": {
       "symbol": "2308.TW",
       "currency": "TWD",
-      "price": 955,
-      "previousClose": 1045,
-      "change": -90,
-      "changePercent": -8.61244,
+      "price": 940,
+      "previousClose": 955,
+      "change": -15,
+      "changePercent": -1.5706805,
       "priceAsOf": null,
-      "marketCap": 2480653991936,
-      "trailingPE": 28.860683,
-      "forwardPE": 15.838083,
+      "marketCap": 2441690742784,
+      "trailingPE": 28.27918,
+      "forwardPE": 15.636096,
       "fiftyTwoWeekHigh": 2585,
       "fiftyTwoWeekLow": 864,
       "targetMean": 2169.476,
@@ -94945,7 +94841,7 @@
       "totalCash": 213211889664,
       "freeCashflow": 44518887424,
       "pegRatio": 1.13,
-      "priceToBook": 7.795982,
+      "priceToBook": 7.673532,
       "beta": 1.64,
       "dividendYield": 0.0121,
       "enterpriseValue": 2448754212864,
@@ -94959,10 +94855,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 423
-        },
         {
           "d": "2024-12-16",
           "c": 426
@@ -96894,20 +96786,24 @@
         {
           "d": "2026-12-11",
           "c": 955
+        },
+        {
+          "d": "2026-12-14",
+          "c": 940
         }
       ]
     },
     "liteon": {
       "symbol": "2301.TW",
       "currency": "TWD",
-      "price": 196.5,
-      "previousClose": 211,
-      "change": -14.5,
-      "changePercent": -6.872038,
+      "price": 194,
+      "previousClose": 196.5,
+      "change": -2.5,
+      "changePercent": -1.2722646,
       "priceAsOf": null,
-      "marketCap": 446010195968,
-      "trailingPE": 20.21605,
-      "forwardPE": 12.785893,
+      "marketCap": 440206098432,
+      "trailingPE": 19.958847,
+      "forwardPE": 12.623223,
       "fiftyTwoWeekHigh": 328,
       "fiftyTwoWeekLow": 139.5,
       "targetMean": 313.08334,
@@ -96928,7 +96824,7 @@
       "totalCash": 74412630016,
       "freeCashflow": -11316352000,
       "pegRatio": 1.79,
-      "priceToBook": 4.494716,
+      "priceToBook": 4.4375315,
       "beta": 1.301,
       "dividendYield": 0.0509,
       "enterpriseValue": 412641918976,
@@ -96942,10 +96838,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 102
-        },
         {
           "d": "2024-12-16",
           "c": 100.5
@@ -98877,20 +98769,24 @@
         {
           "d": "2026-12-11",
           "c": 196.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 194
         }
       ]
     },
     "acbel": {
       "symbol": "6282.TW",
       "currency": "TWD",
-      "price": 32.5,
-      "previousClose": 33.85,
-      "change": -1.3499985,
-      "changePercent": -3.9881787,
+      "price": 32.35,
+      "previousClose": 32.5,
+      "change": -0.15000153,
+      "changePercent": -0.46154317,
       "priceAsOf": null,
-      "marketCap": 27823282176,
-      "trailingPE": 28.508772,
-      "forwardPE": 19.117647,
+      "marketCap": 27694866432,
+      "trailingPE": 28.377192,
+      "forwardPE": 20.218748,
       "fiftyTwoWeekHigh": 70.8,
       "fiftyTwoWeekLow": 25.05,
       "targetMean": 41,
@@ -98911,7 +98807,7 @@
       "totalCash": 9790596096,
       "freeCashflow": -1197850240,
       "pegRatio": 2.91,
-      "priceToBook": 1.2306876,
+      "priceToBook": 1.2014409,
       "beta": 1.138,
       "dividendYield": 0.024600001,
       "enterpriseValue": 35424456704,
@@ -98925,10 +98821,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 31.25
-        },
         {
           "d": "2024-12-16",
           "c": 30.1
@@ -100860,20 +100752,24 @@
         {
           "d": "2026-12-11",
           "c": 32.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 32.35
         }
       ]
     },
     "chicony": {
       "symbol": "6412.TW",
       "currency": "TWD",
-      "price": 50.1,
-      "previousClose": 51.8,
-      "change": -1.7000008,
-      "changePercent": -3.2818549,
+      "price": 49.45,
+      "previousClose": 50.1,
+      "change": -0.6499977,
+      "changePercent": -1.2974007,
       "priceAsOf": null,
-      "marketCap": 20078532608,
-      "trailingPE": 11.059602,
-      "forwardPE": 9.095332,
+      "marketCap": 19818033152,
+      "trailingPE": 10.916115,
+      "forwardPE": 8.977329,
       "fiftyTwoWeekHigh": 112,
       "fiftyTwoWeekLow": 47.2,
       "targetMean": 97,
@@ -100894,7 +100790,7 @@
       "totalCash": 7603483136,
       "freeCashflow": 1459574912,
       "pegRatio": 2.69,
-      "priceToBook": 1.2768561,
+      "priceToBook": 1.26029,
       "beta": 0.782,
       "dividendYield": 0.0739,
       "enterpriseValue": 18414487552,
@@ -100908,10 +100804,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 122
-        },
         {
           "d": "2024-12-16",
           "c": 120
@@ -102843,20 +102735,24 @@
         {
           "d": "2026-12-11",
           "c": 50.1
+        },
+        {
+          "d": "2026-12-14",
+          "c": 49.45
         }
       ]
     },
     "chroma": {
       "symbol": "2360.TW",
       "currency": "TWD",
-      "price": 1010,
-      "previousClose": 1120,
-      "change": -110,
-      "changePercent": -9.821428,
+      "price": 991,
+      "previousClose": 1010,
+      "change": -19,
+      "changePercent": -1.8811882,
       "priceAsOf": null,
-      "marketCap": 427827068928,
-      "trailingPE": 25.262632,
-      "forwardPE": 14.334518,
+      "marketCap": 419778854912,
+      "trailingPE": 25.358238,
+      "forwardPE": 14.064859,
       "fiftyTwoWeekHigh": 2795,
       "fiftyTwoWeekLow": 728,
       "targetMean": 2810.6667,
@@ -102877,7 +102773,7 @@
       "totalCash": 8007698944,
       "freeCashflow": 2268675072,
       "pegRatio": 0.77,
-      "priceToBook": 11.093294,
+      "priceToBook": 10.884608,
       "beta": 1.428,
       "dividendYield": 0.019299999,
       "enterpriseValue": 427378671616,
@@ -102891,10 +102787,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 405
-        },
         {
           "d": "2024-12-16",
           "c": 400.5
@@ -104826,20 +104718,24 @@
         {
           "d": "2026-12-11",
           "c": 1010
+        },
+        {
+          "d": "2026-12-14",
+          "c": 991
         }
       ]
     },
     "avc": {
       "symbol": "3017.TW",
       "currency": "TWD",
-      "price": 2285,
-      "previousClose": 2535,
-      "change": -250,
-      "changePercent": -9.861933,
+      "price": 2335,
+      "previousClose": 2285,
+      "change": 50,
+      "changePercent": 2.1881838,
       "priceAsOf": null,
-      "marketCap": 901383389184,
-      "trailingPE": 25.525023,
-      "forwardPE": 13.866125,
+      "marketCap": 921107300352,
+      "trailingPE": 26.083557,
+      "forwardPE": 14.031054,
       "fiftyTwoWeekHigh": 3700,
       "fiftyTwoWeekLow": 1265,
       "targetMean": 4067.3684,
@@ -104860,7 +104756,7 @@
       "totalCash": 80030760960,
       "freeCashflow": 32253743104,
       "pegRatio": 0.4,
-      "priceToBook": 13.338314,
+      "priceToBook": 13.630181,
       "beta": 0.825,
       "dividendYield": 0.0078,
       "enterpriseValue": 864682311680,
@@ -104874,10 +104770,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 686
-        },
         {
           "d": "2024-12-16",
           "c": 637
@@ -106809,6 +106701,10 @@
         {
           "d": "2026-12-11",
           "c": 2285
+        },
+        {
+          "d": "2026-12-14",
+          "c": 2335
         }
       ]
     },
@@ -106956,14 +106852,14 @@
     "jentech": {
       "symbol": "3653.TW",
       "currency": "TWD",
-      "price": 4720,
-      "previousClose": 5100,
-      "change": -380,
-      "changePercent": -7.4509807,
+      "price": 5025,
+      "previousClose": 4720,
+      "change": 305,
+      "changePercent": 6.4618645,
       "priceAsOf": null,
-      "marketCap": 694800744448,
-      "trailingPE": 86.25731,
-      "forwardPE": 24.839361,
+      "marketCap": 739697819648,
+      "trailingPE": 91.83114,
+      "forwardPE": 26.444447,
       "fiftyTwoWeekHigh": 7440,
       "fiftyTwoWeekLow": 2300,
       "targetMean": 7962.3076,
@@ -106984,7 +106880,7 @@
       "totalCash": 9040792576,
       "freeCashflow": 1716099584,
       "pegRatio": 1.79,
-      "priceToBook": 25.778263,
+      "priceToBook": 27.44402,
       "beta": 0.333,
       "dividendYield": 0.0046,
       "enterpriseValue": 686066761728,
@@ -106998,10 +106894,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1470
-        },
         {
           "d": "2024-12-16",
           "c": 1495
@@ -108933,6 +108825,10 @@
         {
           "d": "2026-12-11",
           "c": 4720
+        },
+        {
+          "d": "2026-12-14",
+          "c": 5025
         }
       ]
     },
@@ -108981,10 +108877,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 1519,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 191.59
-        },
         {
           "d": "2024-12-16",
           "c": 189.46
@@ -110986,14 +110878,14 @@
     "schneider": {
       "symbol": "SU.PA",
       "currency": "EUR",
-      "price": 226,
-      "previousClose": 228.55,
-      "change": -2.550003,
-      "changePercent": -1.115731,
+      "price": 226.9,
+      "previousClose": 226,
+      "change": 0.8999939,
+      "changePercent": 0.3982274,
       "priceAsOf": null,
-      "marketCap": 132805091328,
-      "trailingPE": 27.163462,
-      "forwardPE": 17.99224,
+      "marketCap": 133333958656,
+      "trailingPE": 27.271635,
+      "forwardPE": 18.06389,
       "fiftyTwoWeekHigh": 312.3,
       "fiftyTwoWeekLow": 215.5,
       "targetMean": 318.2239,
@@ -111014,7 +110906,7 @@
       "totalCash": 4518000128,
       "freeCashflow": 5374750208,
       "pegRatio": 2.76,
-      "priceToBook": 5.195044,
+      "priceToBook": 5.215732,
       "beta": 1.207,
       "dividendYield": 0.0186,
       "enterpriseValue": 143650029568,
@@ -111028,10 +110920,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 244.7
-        },
         {
           "d": "2024-12-16",
           "c": 244.65
@@ -113063,6 +112951,10 @@
         {
           "d": "2026-12-11",
           "c": 226
+        },
+        {
+          "d": "2026-12-14",
+          "c": 226.9
         }
       ]
     },
@@ -113116,14 +113008,14 @@
     "ibiden": {
       "symbol": "4062.T",
       "currency": "JPY",
-      "price": 5379,
-      "previousClose": 5874,
-      "change": -495,
-      "changePercent": -8.426967,
+      "price": 5675,
+      "previousClose": 5379,
+      "change": 296,
+      "changePercent": 5.5028815,
       "priceAsOf": null,
-      "marketCap": 3069553934336,
-      "trailingPE": 36.54212,
-      "forwardPE": 17.41002,
+      "marketCap": 3238467731456,
+      "trailingPE": 38.55299,
+      "forwardPE": 18.368074,
       "fiftyTwoWeekHigh": 13740,
       "fiftyTwoWeekLow": 2757.5,
       "targetMean": 11788.235,
@@ -113144,7 +113036,7 @@
       "totalCash": 420487004160,
       "freeCashflow": 154396868608,
       "pegRatio": 2.51,
-      "priceToBook": 5.0419507,
+      "priceToBook": 5.319403,
       "beta": 1.843,
       "dividendYield": 0.0037,
       "enterpriseValue": 2826172628992,
@@ -113158,10 +113050,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1047.5
-        },
         {
           "d": "2024-12-16",
           "c": 1031.75
@@ -115093,20 +114981,24 @@
         {
           "d": "2026-12-11",
           "c": 5379
+        },
+        {
+          "d": "2026-12-14",
+          "c": 5675
         }
       ]
     },
     "advantest": {
       "symbol": "6857.T",
       "currency": "JPY",
-      "price": 25500,
-      "previousClose": 27015,
-      "change": -1515,
-      "changePercent": -5.6079955,
+      "price": 26585,
+      "previousClose": 25500,
+      "change": 1085,
+      "changePercent": 4.254902,
       "priceAsOf": null,
-      "marketCap": 18413648871424,
-      "trailingPE": 32.363693,
-      "forwardPE": 107.26455,
+      "marketCap": 19197132275712,
+      "trailingPE": 33.740734,
+      "forwardPE": 111.828545,
       "fiftyTwoWeekHigh": 41990,
       "fiftyTwoWeekLow": 18460,
       "targetMean": 44310,
@@ -115127,7 +115019,7 @@
       "totalCash": 401784995840,
       "freeCashflow": 408247238656,
       "pegRatio": 0.64,
-      "priceToBook": 16.076532,
+      "priceToBook": 16.760572,
       "beta": 1.322,
       "dividendYield": 0.0038,
       "enterpriseValue": 18115259793408,
@@ -115141,10 +115033,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 9380
-        },
         {
           "d": "2024-12-16",
           "c": 9558
@@ -117076,20 +116964,24 @@
         {
           "d": "2026-12-11",
           "c": 25500
+        },
+        {
+          "d": "2026-12-14",
+          "c": 26585
         }
       ]
     },
     "tel": {
       "symbol": "8035.T",
       "currency": "JPY",
-      "price": 7692,
-      "previousClose": 8025,
-      "change": -333,
-      "changePercent": -4.149533,
+      "price": 7821,
+      "previousClose": 7692,
+      "change": 129,
+      "changePercent": 1.677067,
       "priceAsOf": null,
-      "marketCap": 17361117642752,
-      "trailingPE": 43.172253,
-      "forwardPE": 6.008436,
+      "marketCap": 17652275740672,
+      "trailingPE": 43.89628,
+      "forwardPE": 6.109202,
       "fiftyTwoWeekHigh": 16252,
       "fiftyTwoWeekLow": 6012,
       "targetMean": 14766.667,
@@ -117110,7 +117002,7 @@
       "totalCash": 579761995776,
       "freeCashflow": 500626620416,
       "pegRatio": 9.05,
-      "priceToBook": 7.93343,
+      "priceToBook": 8.066479,
       "beta": 1.454,
       "dividendYield": 0.020299999,
       "enterpriseValue": 16831454642176,
@@ -117124,10 +117016,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 4772
-        },
         {
           "d": "2024-12-16",
           "c": 4731
@@ -119059,20 +118947,24 @@
         {
           "d": "2026-12-11",
           "c": 7692
+        },
+        {
+          "d": "2026-12-14",
+          "c": 7821
         }
       ]
     },
     "disco": {
       "symbol": "6146.T",
       "currency": "JPY",
-      "price": 43310,
-      "previousClose": 44950,
-      "change": -1640,
-      "changePercent": -3.6484983,
+      "price": 44390,
+      "previousClose": 43310,
+      "change": 1080,
+      "changePercent": 2.4936504,
       "priceAsOf": null,
-      "marketCap": 4699456536576,
-      "trailingPE": 29.451565,
-      "forwardPE": 31.823593,
+      "marketCap": 4816644341760,
+      "trailingPE": 30.185984,
+      "forwardPE": 32.617165,
       "fiftyTwoWeekHigh": 91680,
       "fiftyTwoWeekLow": 37210,
       "targetMean": 72615.79,
@@ -119093,7 +118985,7 @@
       "totalCash": 342410985472,
       "freeCashflow": 151250993152,
       "pegRatio": 1.15,
-      "priceToBook": 7.476437,
+      "priceToBook": 7.6628733,
       "beta": 1.104,
       "dividendYield": 0.012999999,
       "enterpriseValue": 4357488640000,
@@ -119107,10 +118999,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 40510
-        },
         {
           "d": "2024-12-16",
           "c": 41190
@@ -121042,6 +120930,10 @@
         {
           "d": "2026-12-11",
           "c": 43310
+        },
+        {
+          "d": "2026-12-14",
+          "c": 44390
         }
       ]
     },
@@ -121137,10 +121029,6 @@
       "insiderNetTxnCount": -8,
       "insiderNetShares": -25593,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 306.75
-        },
         {
           "d": "2024-12-16",
           "c": 313.49
@@ -123185,10 +123073,6 @@
       "insiderNetShares": -25118,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 74.87
-        },
-        {
           "d": "2024-12-16",
           "c": 77.26
         },
@@ -125232,10 +125116,6 @@
       "insiderNetShares": -3000,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 167.09
-        },
-        {
           "d": "2024-12-16",
           "c": 170.55
         },
@@ -127278,10 +127158,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -591454,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 20.68
-        },
         {
           "d": "2024-12-16",
           "c": 20.9
@@ -130593,14 +130469,14 @@
     "winsemi": {
       "symbol": "3105.TWO",
       "currency": "TWD",
-      "price": 509,
-      "previousClose": 565,
-      "change": -56,
-      "changePercent": -9.911505,
+      "price": 506,
+      "previousClose": 509,
+      "change": -3,
+      "changePercent": -0.589391,
       "priceAsOf": null,
-      "marketCap": 215785652224,
-      "trailingPE": 48.38403,
-      "forwardPE": 36.822235,
+      "marketCap": 214513827840,
+      "trailingPE": 44.30823,
+      "forwardPE": 36.60521,
       "fiftyTwoWeekHigh": 637,
       "fiftyTwoWeekLow": 166,
       "targetMean": 524.4,
@@ -130621,7 +130497,7 @@
       "totalCash": 6896975872,
       "freeCashflow": 945370240,
       "pegRatio": 0.39,
-      "priceToBook": 4.7626176,
+      "priceToBook": 4.734547,
       "beta": 1.958,
       "dividendYield": 0.0039,
       "enterpriseValue": 221723443200,
@@ -130635,10 +130511,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 110
-        },
         {
           "d": "2024-12-16",
           "c": 110
@@ -132570,6 +132442,10 @@
         {
           "d": "2026-12-11",
           "c": 509
+        },
+        {
+          "d": "2026-12-14",
+          "c": 506
         }
       ]
     },
@@ -132623,14 +132499,14 @@
     "ememory": {
       "symbol": "3529.TWO",
       "currency": "TWD",
-      "price": 3095,
-      "previousClose": 3220,
-      "change": -125,
-      "changePercent": -3.8819876,
+      "price": 3400,
+      "previousClose": 3095,
+      "change": 305,
+      "changePercent": 9.854605,
       "priceAsOf": null,
-      "marketCap": 231156269056,
-      "trailingPE": 97.44962,
-      "forwardPE": 68.5496,
+      "marketCap": null,
+      "trailingPE": 107.052895,
+      "forwardPE": 75.304886,
       "fiftyTwoWeekHigh": 4785,
       "fiftyTwoWeekLow": 1490,
       "targetMean": 3597.1428,
@@ -132651,7 +132527,7 @@
       "totalCash": 3683351040,
       "freeCashflow": 1730371072,
       "pegRatio": 5.2,
-      "priceToBook": 55.999855,
+      "priceToBook": 61.518417,
       "beta": 1.276,
       "dividendYield": 0.0066000004,
       "enterpriseValue": 227585359872,
@@ -132665,10 +132541,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 3275
-        },
         {
           "d": "2024-12-16",
           "c": 3240
@@ -134600,20 +134472,24 @@
         {
           "d": "2026-12-11",
           "c": 3095
+        },
+        {
+          "d": "2026-12-14",
+          "c": 3400
         }
       ]
     },
     "phison": {
       "symbol": "8299.TWO",
       "currency": "TWD",
-      "price": 1540,
-      "previousClose": 1665,
-      "change": -125,
-      "changePercent": -7.5075073,
+      "price": 1495,
+      "previousClose": 1540,
+      "change": -45,
+      "changePercent": -2.922078,
       "priceAsOf": null,
-      "marketCap": 337936056320,
-      "trailingPE": 4.8394194,
-      "forwardPE": 5.2171173,
+      "marketCap": 328061321216,
+      "trailingPE": 4.6980076,
+      "forwardPE": 5.064669,
       "fiftyTwoWeekHigh": 2880,
       "fiftyTwoWeekLow": 1020,
       "targetMean": 2252.8462,
@@ -134634,7 +134510,7 @@
       "totalCash": 27675590656,
       "freeCashflow": -15142166528,
       "pegRatio": 0.11,
-      "priceToBook": 2.8538866,
+      "priceToBook": 2.7704937,
       "beta": 1.873,
       "dividendYield": 0.0150999995,
       "enterpriseValue": 339147030528,
@@ -134648,10 +134524,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 466
-        },
         {
           "d": "2024-12-16",
           "c": 465
@@ -136583,6 +136455,10 @@
         {
           "d": "2026-12-11",
           "c": 1540
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1495
         }
       ]
     },
@@ -136595,8 +136471,8 @@
       "changePercent": 3.3817558,
       "priceAsOf": null,
       "marketCap": 24824672256,
-      "trailingPE": 38.415665,
-      "forwardPE": 13.482344,
+      "trailingPE": 37.733727,
+      "forwardPE": 13.468589,
       "fiftyTwoWeekHigh": 134.92,
       "fiftyTwoWeekLow": 53.1,
       "targetMean": 94.48,
@@ -136631,10 +136507,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -3384,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 65.96
-        },
         {
           "d": "2024-12-16",
           "c": 66.44
@@ -138636,14 +138508,14 @@
     "infineon": {
       "symbol": "IFX.DE",
       "currency": "EUR",
-      "price": 45.415,
-      "previousClose": 45.595,
-      "change": -0.1800003,
-      "changePercent": -0.39478078,
+      "price": 45.4,
+      "previousClose": 45.415,
+      "change": -0.01499939,
+      "changePercent": -0.033021938,
       "priceAsOf": null,
-      "marketCap": 59069263872,
-      "trailingPE": 39.83772,
-      "forwardPE": 11.668959,
+      "marketCap": 59049754624,
+      "trailingPE": 39.824562,
+      "forwardPE": 11.665104,
       "fiftyTwoWeekHigh": 88.83,
       "fiftyTwoWeekLow": 34.8,
       "targetMean": 79.48,
@@ -138663,8 +138535,8 @@
       "totalDebt": 7325000192,
       "totalCash": 2136999936,
       "freeCashflow": 1020124992,
-      "pegRatio": 7.53,
-      "priceToBook": 3.2866552,
+      "pegRatio": 7.5,
+      "priceToBook": 3.2855697,
       "beta": 1.966,
       "dividendYield": 0.0077,
       "enterpriseValue": 64257265664,
@@ -138678,10 +138550,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 33.02
-        },
         {
           "d": "2024-12-16",
           "c": 32.85
@@ -140697,6 +140565,10 @@
         {
           "d": "2026-12-11",
           "c": 45.415
+        },
+        {
+          "d": "2026-12-14",
+          "c": 45.4
         }
       ]
     },
@@ -140745,10 +140617,6 @@
       "insiderNetTxnCount": -3,
       "insiderNetShares": -15000,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 57.41
-        },
         {
           "d": "2024-12-16",
           "c": 59.14
@@ -142750,14 +142618,14 @@
     "shihlin": {
       "symbol": "1503.TW",
       "currency": "TWD",
-      "price": 155.5,
-      "previousClose": 162,
-      "change": -6.5,
-      "changePercent": -4.0123453,
+      "price": 158,
+      "previousClose": 155.5,
+      "change": 2.5,
+      "changePercent": 1.607717,
       "priceAsOf": null,
-      "marketCap": 81011146752,
-      "trailingPE": 20.623343,
-      "forwardPE": 12.714637,
+      "marketCap": 82313576448,
+      "trailingPE": 20.954906,
+      "forwardPE": 12.919052,
       "fiftyTwoWeekHigh": 269.5,
       "fiftyTwoWeekLow": 138,
       "targetMean": 243.5,
@@ -142778,7 +142646,7 @@
       "totalCash": 3204157952,
       "freeCashflow": 172124752,
       "pegRatio": 1.13,
-      "priceToBook": 2.0947838,
+      "priceToBook": 2.128462,
       "beta": 1.069,
       "dividendYield": 0.0322,
       "enterpriseValue": 81096540160,
@@ -142792,10 +142660,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 191.5
-        },
         {
           "d": "2024-12-16",
           "c": 188.5
@@ -144727,20 +144591,24 @@
         {
           "d": "2026-12-11",
           "c": 155.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 158
         }
       ]
     },
     "chunghsin": {
       "symbol": "1513.TW",
       "currency": "TWD",
-      "price": 134.5,
-      "previousClose": 137.5,
-      "change": -3,
-      "changePercent": -2.1818182,
+      "price": 134,
+      "previousClose": 134.5,
+      "change": -0.5,
+      "changePercent": -0.3717472,
       "priceAsOf": null,
-      "marketCap": 66452951040,
-      "trailingPE": 14.635474,
-      "forwardPE": 12.835757,
+      "marketCap": 66205913088,
+      "trailingPE": 14.581067,
+      "forwardPE": 12.78804,
       "fiftyTwoWeekHigh": 201,
       "fiftyTwoWeekLow": 127,
       "targetMean": 183.875,
@@ -144761,7 +144629,7 @@
       "totalCash": 4341596160,
       "freeCashflow": 7101990912,
       "pegRatio": 0.97,
-      "priceToBook": 3.041679,
+      "priceToBook": 3.0303714,
       "beta": 0.931,
       "dividendYield": 0.0446,
       "enterpriseValue": 73072132096,
@@ -144775,10 +144643,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 153
-        },
         {
           "d": "2024-12-16",
           "c": 150
@@ -146710,20 +146574,24 @@
         {
           "d": "2026-12-11",
           "c": 134.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 134
         }
       ]
     },
     "yali": {
       "symbol": "1514.TW",
       "currency": "TWD",
-      "price": 71.8,
-      "previousClose": 74.8,
-      "change": -3,
-      "changePercent": -4.010695,
+      "price": 70.5,
+      "previousClose": 71.8,
+      "change": -1.300003,
+      "changePercent": -1.8105891,
       "priceAsOf": null,
-      "marketCap": 19837399040,
-      "trailingPE": 20.455841,
-      "forwardPE": 19.797777,
+      "marketCap": 19478224896,
+      "trailingPE": 20.375723,
+      "forwardPE": 19.439322,
       "fiftyTwoWeekHigh": 146.56863,
       "fiftyTwoWeekLow": 65.6,
       "targetMean": 92.66667,
@@ -146744,7 +146612,7 @@
       "totalCash": 1847778944,
       "freeCashflow": -210808000,
       "pegRatio": 0.98,
-      "priceToBook": 3.062095,
+      "priceToBook": 3.006653,
       "beta": 1.193,
       "dividendYield": 0.0279,
       "enterpriseValue": 22100983808,
@@ -146758,10 +146626,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 96.1174
-        },
         {
           "d": "2024-12-16",
           "c": 94.099
@@ -148693,20 +148557,24 @@
         {
           "d": "2026-12-11",
           "c": 71.8
+        },
+        {
+          "d": "2026-12-14",
+          "c": 70.5
         }
       ]
     },
     "walsin-hc": {
       "symbol": "1519.TW",
       "currency": "TWD",
-      "price": 483,
-      "previousClose": 494.5,
-      "change": -11.5,
-      "changePercent": -2.3255813,
+      "price": 485.5,
+      "previousClose": 483,
+      "change": 2.5,
+      "changePercent": 0.51759833,
       "priceAsOf": null,
-      "marketCap": 167827570688,
-      "trailingPE": 31.60995,
-      "forwardPE": 20.580788,
+      "marketCap": 168696250368,
+      "trailingPE": 31.773561,
+      "forwardPE": 20.687313,
       "fiftyTwoWeekHigh": 1013.63635,
       "fiftyTwoWeekLow": 390.5,
       "targetMean": 878.88635,
@@ -148727,7 +148595,7 @@
       "totalCash": 5969556992,
       "freeCashflow": 1521351808,
       "pegRatio": 0.39,
-      "priceToBook": 15.86728,
+      "priceToBook": 15.949409,
       "beta": 1.136,
       "dividendYield": 0.0228,
       "enterpriseValue": 165709447168,
@@ -148741,10 +148609,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 437.1901
-        },
         {
           "d": "2024-12-16",
           "c": 428.0992
@@ -150676,20 +150540,24 @@
         {
           "d": "2026-12-11",
           "c": 483
+        },
+        {
+          "d": "2026-12-14",
+          "c": 485.5
         }
       ]
     },
     "airtac": {
       "symbol": "1590.TW",
       "currency": "TWD",
-      "price": 930,
-      "previousClose": 981,
-      "change": -51,
-      "changePercent": -5.1987767,
+      "price": 952,
+      "previousClose": 930,
+      "change": 22,
+      "changePercent": 2.3655913,
       "priceAsOf": null,
-      "marketCap": 185999998976,
-      "trailingPE": 16.681614,
-      "forwardPE": 13.435353,
+      "marketCap": 190400004096,
+      "trailingPE": 17.076233,
+      "forwardPE": 13.792429,
       "fiftyTwoWeekHigh": 1615,
       "fiftyTwoWeekLow": 856,
       "targetMean": 1594.1052,
@@ -150710,7 +150578,7 @@
       "totalCash": 5032465920,
       "freeCashflow": -959454976,
       "pegRatio": 1.6,
-      "priceToBook": 3.2043772,
+      "priceToBook": 3.2801797,
       "beta": 1.255,
       "dividendYield": 0.0323,
       "enterpriseValue": 181218476032,
@@ -150724,10 +150592,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 840
-        },
         {
           "d": "2024-12-16",
           "c": 831
@@ -152659,20 +152523,24 @@
         {
           "d": "2026-12-11",
           "c": 930
+        },
+        {
+          "d": "2026-12-14",
+          "c": 952
         }
       ]
     },
     "hiwin": {
       "symbol": "2049.TW",
       "currency": "TWD",
-      "price": 287.5,
-      "previousClose": 319,
-      "change": -31.5,
-      "changePercent": -9.874608,
+      "price": 284,
+      "previousClose": 287.5,
+      "change": -3.5,
+      "changePercent": -1.2173914,
       "priceAsOf": null,
-      "marketCap": 101715271680,
-      "trailingPE": 32.707623,
-      "forwardPE": 22.085705,
+      "marketCap": 100477001728,
+      "trailingPE": 32.309444,
+      "forwardPE": 21.816835,
       "fiftyTwoWeekHigh": 426,
       "fiftyTwoWeekLow": 190,
       "targetMean": 385.2353,
@@ -152693,7 +152561,7 @@
       "totalCash": 10136906752,
       "freeCashflow": 3319175936,
       "pegRatio": 2.83,
-      "priceToBook": 2.5047917,
+      "priceToBook": 2.4742987,
       "beta": 1.046,
       "dividendYield": 0.0069999998,
       "enterpriseValue": 101344772096,
@@ -152707,10 +152575,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 248
-        },
         {
           "d": "2024-12-16",
           "c": 246
@@ -154642,20 +154506,24 @@
         {
           "d": "2026-12-11",
           "c": 287.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 284
         }
       ]
     },
     "tg": {
       "symbol": "1802.TW",
       "currency": "TWD",
-      "price": 59.9,
-      "previousClose": 64.6,
-      "change": -4.699997,
-      "changePercent": -7.2755375,
+      "price": 57.8,
+      "previousClose": 59.9,
+      "change": -2.1000023,
+      "changePercent": -3.505847,
       "priceAsOf": null,
-      "marketCap": 174192852992,
-      "trailingPE": 35.235294,
-      "forwardPE": 17.827381,
+      "marketCap": 168085913600,
+      "trailingPE": 34,
+      "forwardPE": 17.202381,
       "fiftyTwoWeekHigh": 89.5,
       "fiftyTwoWeekLow": 32.25,
       "targetMean": 72,
@@ -154676,7 +154544,7 @@
       "totalCash": 8597859328,
       "freeCashflow": -5805473280,
       "pegRatio": null,
-      "priceToBook": 3.157451,
+      "priceToBook": 3.0467553,
       "beta": 1.18,
       "dividendYield": 0,
       "enterpriseValue": 195020144640,
@@ -154690,10 +154558,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 18.5
-        },
         {
           "d": "2024-12-16",
           "c": 17.75
@@ -156625,6 +156489,10 @@
         {
           "d": "2026-12-11",
           "c": 59.9
+        },
+        {
+          "d": "2026-12-14",
+          "c": 57.8
         }
       ]
     },
@@ -156678,14 +156546,14 @@
     "elitematerial": {
       "symbol": "2383.TW",
       "currency": "TWD",
-      "price": 3590,
-      "previousClose": 3970,
-      "change": -380,
-      "changePercent": -9.571789,
+      "price": 3660,
+      "previousClose": 3590,
+      "change": 70,
+      "changePercent": 1.9498607,
       "priceAsOf": null,
-      "marketCap": 1286372327424,
-      "trailingPE": 38.48215,
-      "forwardPE": 12.7664795,
+      "marketCap": 1311454789632,
+      "trailingPE": 39.232502,
+      "forwardPE": 13.015408,
       "fiftyTwoWeekHigh": 6470,
       "fiftyTwoWeekLow": 1465,
       "targetMean": 8214.474,
@@ -156706,7 +156574,7 @@
       "totalCash": 29678813184,
       "freeCashflow": -10799199232,
       "pegRatio": 0.87,
-      "priceToBook": 17.509205,
+      "priceToBook": 17.85061,
       "beta": 1.679,
       "dividendYield": 0.0069999998,
       "enterpriseValue": 1301569470464,
@@ -156720,10 +156588,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 599
-        },
         {
           "d": "2024-12-16",
           "c": 610
@@ -158655,20 +158519,24 @@
         {
           "d": "2026-12-11",
           "c": 3590
+        },
+        {
+          "d": "2026-12-14",
+          "c": 3660
         }
       ]
     },
     "iteq": {
       "symbol": "6213.TW",
       "currency": "TWD",
-      "price": 463,
-      "previousClose": 514,
-      "change": -51,
-      "changePercent": -9.922179,
+      "price": 430,
+      "previousClose": 463,
+      "change": -33,
+      "changePercent": -7.1274295,
       "priceAsOf": null,
-      "marketCap": 168338472960,
-      "trailingPE": 33.166187,
-      "forwardPE": 7.998491,
+      "marketCap": 156340273152,
+      "trailingPE": 30.802292,
+      "forwardPE": 8.164333,
       "fiftyTwoWeekHigh": 885,
       "fiftyTwoWeekLow": 102,
       "targetMean": 859.4545,
@@ -158689,7 +158557,7 @@
       "totalCash": 3811767040,
       "freeCashflow": -6691302912,
       "pegRatio": 3.81,
-      "priceToBook": 6.4998875,
+      "priceToBook": 6.037545,
       "beta": 1.765,
       "dividendYield": 0.0064999997,
       "enterpriseValue": 174304395264,
@@ -158703,10 +158571,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 77.6
-        },
         {
           "d": "2024-12-16",
           "c": 77.1
@@ -160638,6 +160502,10 @@
         {
           "d": "2026-12-11",
           "c": 463
+        },
+        {
+          "d": "2026-12-14",
+          "c": 430
         }
       ]
     },
@@ -160691,14 +160559,14 @@
     "goldcircuit": {
       "symbol": "2368.TW",
       "currency": "TWD",
-      "price": 648,
-      "previousClose": 719,
-      "change": -71,
-      "changePercent": -9.8748255,
+      "price": 640,
+      "previousClose": 648,
+      "change": -8,
+      "changePercent": -1.2345679,
       "priceAsOf": null,
-      "marketCap": 336725442560,
-      "trailingPE": 19.18295,
-      "forwardPE": 9.394829,
+      "marketCap": 332568330240,
+      "trailingPE": 18.946123,
+      "forwardPE": 9.278844,
       "fiftyTwoWeekHigh": 1580,
       "fiftyTwoWeekLow": 577,
       "targetMean": 1456.6666,
@@ -160719,7 +160587,7 @@
       "totalCash": 23045494784,
       "freeCashflow": -148234000,
       "pegRatio": 0.39,
-      "priceToBook": 6.3044834,
+      "priceToBook": 6.22665,
       "beta": 1.009,
       "dividendYield": 0.0150999995,
       "enterpriseValue": 327393574912,
@@ -160733,10 +160601,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 232
-        },
         {
           "d": "2024-12-16",
           "c": 240.5
@@ -162668,6 +162532,10 @@
         {
           "d": "2026-12-11",
           "c": 648
+        },
+        {
+          "d": "2026-12-14",
+          "c": 640
         }
       ]
     },
@@ -162768,14 +162636,14 @@
     "powertech": {
       "symbol": "6239.TW",
       "currency": "TWD",
-      "price": 189.5,
-      "previousClose": 205,
-      "change": -15.5,
-      "changePercent": -7.560976,
+      "price": 186.5,
+      "previousClose": 189.5,
+      "change": -3,
+      "changePercent": -1.5831136,
       "priceAsOf": null,
-      "marketCap": 138107027456,
-      "trailingPE": 16.435387,
-      "forwardPE": 10.196532,
+      "marketCap": 135920640000,
+      "trailingPE": 16.175196,
+      "forwardPE": 10.0351095,
       "fiftyTwoWeekHigh": 387,
       "fiftyTwoWeekLow": 152,
       "targetMean": 329.1111,
@@ -162796,7 +162664,7 @@
       "totalCash": 24885929984,
       "freeCashflow": -4670357504,
       "pegRatio": 7.67,
-      "priceToBook": 2.459378,
+      "priceToBook": 2.4204433,
       "beta": 1.78,
       "dividendYield": 0.023699999,
       "enterpriseValue": 175191752704,
@@ -162810,10 +162678,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 117.5
-        },
         {
           "d": "2024-12-16",
           "c": 115
@@ -164745,6 +164609,10 @@
         {
           "d": "2026-12-11",
           "c": 189.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 186.5
         }
       ]
     },
@@ -164845,14 +164713,14 @@
     "winway": {
       "symbol": "6515.TW",
       "currency": "TWD",
-      "price": 3175,
-      "previousClose": 3525,
-      "change": -350,
-      "changePercent": -9.929078,
+      "price": 3080,
+      "previousClose": 3175,
+      "change": -95,
+      "changePercent": -2.992126,
       "priceAsOf": null,
-      "marketCap": 115927261184,
-      "trailingPE": 39.952183,
-      "forwardPE": 18.264791,
+      "marketCap": 112458571776,
+      "trailingPE": 38.756763,
+      "forwardPE": 17.718287,
       "fiftyTwoWeekHigh": 11490,
       "fiftyTwoWeekLow": 2545,
       "targetMean": 7702.0835,
@@ -164873,7 +164741,7 @@
       "totalCash": 5929972224,
       "freeCashflow": 814427776,
       "pegRatio": 0.83,
-      "priceToBook": 11.841227,
+      "priceToBook": 11.486922,
       "beta": 1.582,
       "dividendYield": 0.0156,
       "enterpriseValue": 111450292224,
@@ -164887,10 +164755,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 1130
-        },
         {
           "d": "2024-12-16",
           "c": 1090
@@ -166822,20 +166686,24 @@
         {
           "d": "2026-12-11",
           "c": 3175
+        },
+        {
+          "d": "2026-12-14",
+          "c": 3080
         }
       ]
     },
     "machvision": {
       "symbol": "3563.TW",
       "currency": "TWD",
-      "price": 494.5,
-      "previousClose": 547,
-      "change": -52.5,
-      "changePercent": -9.597806,
+      "price": 488,
+      "previousClose": 494.5,
+      "change": -6.5,
+      "changePercent": -1.3144591,
       "priceAsOf": null,
-      "marketCap": 31628642304,
-      "trailingPE": 29.417015,
-      "forwardPE": 15.0509815,
+      "marketCap": 31212898304,
+      "trailingPE": 24.85991,
+      "forwardPE": 14.853143,
       "fiftyTwoWeekHigh": 997,
       "fiftyTwoWeekLow": 402,
       "targetMean": 922.5,
@@ -166856,7 +166724,7 @@
       "totalCash": 4008360960,
       "freeCashflow": 585721856,
       "pegRatio": 9,
-      "priceToBook": 5.4377704,
+      "priceToBook": 5.3662934,
       "beta": 0.643,
       "dividendYield": 0.026300002,
       "enterpriseValue": 27824041984,
@@ -166870,10 +166738,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 417.5
-        },
         {
           "d": "2024-12-16",
           "c": 398
@@ -168805,6 +168669,10 @@
         {
           "d": "2026-12-11",
           "c": 494.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 488
         }
       ]
     },
@@ -168952,14 +168820,14 @@
     "asus": {
       "symbol": "2357.TW",
       "currency": "TWD",
-      "price": 750,
-      "previousClose": 768,
-      "change": -18,
-      "changePercent": -2.34375,
+      "price": 742,
+      "previousClose": 750,
+      "change": -8,
+      "changePercent": -1.0666666,
       "priceAsOf": null,
-      "marketCap": 557070221312,
-      "trailingPE": 9.06016,
-      "forwardPE": 9.301831,
+      "marketCap": 551128137728,
+      "trailingPE": 8.998302,
+      "forwardPE": 9.202611,
       "fiftyTwoWeekHigh": 1030,
       "fiftyTwoWeekLow": 490,
       "targetMean": 1021.53845,
@@ -168980,7 +168848,7 @@
       "totalCash": 132431781888,
       "freeCashflow": -121230229504,
       "pegRatio": 1.04,
-      "priceToBook": 1.5849736,
+      "priceToBook": 1.5680672,
       "beta": 0.683,
       "dividendYield": 0.055999998,
       "enterpriseValue": 687095087104,
@@ -168994,10 +168862,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 615
-        },
         {
           "d": "2024-12-16",
           "c": 601
@@ -170929,20 +170793,24 @@
         {
           "d": "2026-12-11",
           "c": 750
+        },
+        {
+          "d": "2026-12-14",
+          "c": 742
         }
       ]
     },
     "gigabyte": {
       "symbol": "2376.TW",
       "currency": "TWD",
-      "price": 226,
-      "previousClose": 234,
-      "change": -8,
-      "changePercent": -3.4188037,
+      "price": 209,
+      "previousClose": 226,
+      "change": -17,
+      "changePercent": -7.5221243,
       "priceAsOf": null,
-      "marketCap": 162694889472,
-      "trailingPE": 7.0957613,
-      "forwardPE": 5.714286,
+      "marketCap": 150456778752,
+      "trailingPE": 6.5620093,
+      "forwardPE": 5.2600994,
       "fiftyTwoWeekHigh": 402,
       "fiftyTwoWeekLow": 206.5,
       "targetMean": 405.41666,
@@ -170963,7 +170831,7 @@
       "totalCash": 56608157696,
       "freeCashflow": -89910484992,
       "pegRatio": 0.5,
-      "priceToBook": 2.053127,
+      "priceToBook": 1.8986882,
       "beta": 1.088,
       "dividendYield": 0.0531,
       "enterpriseValue": 251394015232,
@@ -170977,10 +170845,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 268
-        },
         {
           "d": "2024-12-16",
           "c": 260
@@ -172912,20 +172776,24 @@
         {
           "d": "2026-12-11",
           "c": 226
+        },
+        {
+          "d": "2026-12-14",
+          "c": 209
         }
       ]
     },
     "mitac": {
       "symbol": "3706.TW",
       "currency": "TWD",
-      "price": 59.5,
-      "previousClose": 62.3,
-      "change": -2.7999992,
-      "changePercent": -4.494381,
+      "price": 60,
+      "previousClose": 59.5,
+      "change": 0.5,
+      "changePercent": 0.8403362,
       "priceAsOf": null,
-      "marketCap": 87594475520,
-      "trailingPE": 11.923848,
-      "forwardPE": 7.585474,
+      "marketCap": 88330559488,
+      "trailingPE": 12.024049,
+      "forwardPE": 7.649217,
       "fiftyTwoWeekHigh": 94.09091,
       "fiftyTwoWeekLow": 50.57591,
       "targetMean": 95.80182,
@@ -172946,7 +172814,7 @@
       "totalCash": 16580440064,
       "freeCashflow": -37145890816,
       "pegRatio": 1.9,
-      "priceToBook": 1.1050441,
+      "priceToBook": 1.1143303,
       "beta": 0.518,
       "dividendYield": 0.05,
       "enterpriseValue": 117838594048,
@@ -172960,10 +172828,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 64.2149
-        },
         {
           "d": "2024-12-16",
           "c": 62.6446
@@ -174895,20 +174759,24 @@
         {
           "d": "2026-12-11",
           "c": 59.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 60
         }
       ]
     },
     "advantech": {
       "symbol": "2395.TW",
       "currency": "TWD",
-      "price": 649,
-      "previousClose": 674,
-      "change": -25,
-      "changePercent": -3.709199,
+      "price": 676,
+      "previousClose": 649,
+      "change": 27,
+      "changePercent": 4.160247,
       "priceAsOf": null,
-      "marketCap": 565980889088,
-      "trailingPE": 30.060213,
-      "forwardPE": 25.277912,
+      "marketCap": 589527121920,
+      "trailingPE": 34.402035,
+      "forwardPE": 26.151285,
       "fiftyTwoWeekHigh": 754,
       "fiftyTwoWeekLow": 271,
       "targetMean": 731.2353,
@@ -174929,7 +174797,7 @@
       "totalCash": 18090176512,
       "freeCashflow": 1629280896,
       "pegRatio": 1.94,
-      "priceToBook": 9.004759,
+      "priceToBook": 9.379379,
       "beta": 0.797,
       "dividendYield": 0.0172,
       "enterpriseValue": 553427664896,
@@ -174943,10 +174811,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 352.5
-        },
         {
           "d": "2024-12-16",
           "c": 351
@@ -176878,20 +176742,24 @@
         {
           "d": "2026-12-11",
           "c": 649
+        },
+        {
+          "d": "2026-12-14",
+          "c": 676
         }
       ]
     },
     "ennoconn": {
       "symbol": "6414.TW",
       "currency": "TWD",
-      "price": 297,
-      "previousClose": 315.5,
-      "change": -18.5,
-      "changePercent": -5.8637085,
+      "price": 304.5,
+      "previousClose": 297,
+      "change": 7.5,
+      "changePercent": 2.5252526,
       "priceAsOf": null,
-      "marketCap": 44006567936,
-      "trailingPE": 12.137311,
-      "forwardPE": 8.851699,
+      "marketCap": 45117841408,
+      "trailingPE": 12.4438095,
+      "forwardPE": 9.075227,
       "fiftyTwoWeekHigh": 522,
       "fiftyTwoWeekLow": 256,
       "targetMean": 501.16666,
@@ -176912,7 +176780,7 @@
       "totalCash": 37810561024,
       "freeCashflow": 1535336576,
       "pegRatio": 0.62,
-      "priceToBook": 1.7769747,
+      "priceToBook": 1.8218478,
       "beta": 0.667,
       "dividendYield": 0.0464,
       "enterpriseValue": 97376870400,
@@ -176926,10 +176794,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 299.5
-        },
         {
           "d": "2024-12-16",
           "c": 282
@@ -178861,20 +178725,24 @@
         {
           "d": "2026-12-11",
           "c": 297
+        },
+        {
+          "d": "2026-12-14",
+          "c": 304.5
         }
       ]
     },
     "systex": {
       "symbol": "6214.TW",
       "currency": "TWD",
-      "price": 176,
-      "previousClose": 181,
-      "change": -5,
-      "changePercent": -2.762431,
+      "price": 189,
+      "previousClose": 176,
+      "change": 13,
+      "changePercent": 7.3863635,
       "priceAsOf": null,
-      "marketCap": 47914778624,
-      "trailingPE": 17.86802,
-      "forwardPE": 15.53398,
+      "marketCap": 51453939712,
+      "trailingPE": 19.187817,
+      "forwardPE": 16.681377,
       "fiftyTwoWeekHigh": 204,
       "fiftyTwoWeekLow": 104.5,
       "targetMean": 180,
@@ -178895,7 +178763,7 @@
       "totalCash": 14030069760,
       "freeCashflow": 3834859776,
       "pegRatio": 1.54,
-      "priceToBook": 2.5566533,
+      "priceToBook": 2.745497,
       "beta": 0.456,
       "dividendYield": 0.0341,
       "enterpriseValue": 41110622208,
@@ -178909,10 +178777,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 152
-        },
         {
           "d": "2024-12-16",
           "c": 144
@@ -180844,20 +180708,24 @@
         {
           "d": "2026-12-11",
           "c": 176
+        },
+        {
+          "d": "2026-12-14",
+          "c": 189
         }
       ]
     },
     "aspire": {
       "symbol": "2471.TW",
       "currency": "TWD",
-      "price": 76,
-      "previousClose": 80,
-      "change": -4,
-      "changePercent": -5,
+      "price": 83.6,
+      "previousClose": 76,
+      "change": 7.5999985,
+      "changePercent": 9.999998,
       "priceAsOf": null,
-      "marketCap": 3591303936,
-      "trailingPE": 15.415822,
-      "forwardPE": 25.24917,
+      "marketCap": 3950434304,
+      "trailingPE": 16.957403,
+      "forwardPE": 27.774086,
       "fiftyTwoWeekHigh": 94.3,
       "fiftyTwoWeekLow": 46.45,
       "targetMean": null,
@@ -180878,7 +180746,7 @@
       "totalCash": 1072608000,
       "freeCashflow": 321675008,
       "pegRatio": 0.74,
-      "priceToBook": 3.8418765,
+      "priceToBook": 4.226064,
       "beta": -0.033,
       "dividendYield": 0.0436,
       "enterpriseValue": 2529980928,
@@ -180892,10 +180760,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 57.5
-        },
         {
           "d": "2024-12-16",
           "c": 53.2
@@ -182827,19 +182691,23 @@
         {
           "d": "2026-12-11",
           "c": 76
+        },
+        {
+          "d": "2026-12-14",
+          "c": 83.6
         }
       ]
     },
     "zerone": {
       "symbol": "3029.TW",
       "currency": "TWD",
-      "price": 145,
-      "previousClose": 150,
-      "change": -5,
-      "changePercent": -3.3333335,
+      "price": 150,
+      "previousClose": 145,
+      "change": 5,
+      "changePercent": 3.4482758,
       "priceAsOf": null,
-      "marketCap": 23954722816,
-      "trailingPE": 19.541779,
+      "marketCap": 24780748800,
+      "trailingPE": 20.215633,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 158,
       "fiftyTwoWeekLow": 92.1,
@@ -182861,7 +182729,7 @@
       "totalCash": 4149038080,
       "freeCashflow": -334940000,
       "pegRatio": 1.45,
-      "priceToBook": 4.3340507,
+      "priceToBook": 4.4835005,
       "beta": 0.296,
       "dividendYield": 0.0379,
       "enterpriseValue": 23885856768,
@@ -182875,10 +182743,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 154
-        },
         {
           "d": "2024-12-16",
           "c": 148
@@ -184810,6 +184674,10 @@
         {
           "d": "2026-12-11",
           "c": 145
+        },
+        {
+          "d": "2026-12-14",
+          "c": 150
         }
       ]
     },
@@ -184817,9 +184685,9 @@
       "symbol": "2451.TW",
       "currency": "TWD",
       "price": 218.5,
-      "previousClose": 231.5,
-      "change": -13,
-      "changePercent": -5.6155505,
+      "previousClose": 218.5,
+      "change": 0,
+      "changePercent": 0,
       "priceAsOf": null,
       "marketCap": 94237892608,
       "trailingPE": 3.1321673,
@@ -184858,10 +184726,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 90.6
-        },
         {
           "d": "2024-12-16",
           "c": 91.2
@@ -186793,6 +186657,10 @@
         {
           "d": "2026-12-11",
           "c": 218.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 218.5
         }
       ]
     },
@@ -186846,13 +186714,13 @@
     "teamgroup": {
       "symbol": "4967.TW",
       "currency": "TWD",
-      "price": 204.5,
-      "previousClose": 224.5,
-      "change": -20,
-      "changePercent": -8.908686,
+      "price": 197,
+      "previousClose": 204.5,
+      "change": -7.5,
+      "changePercent": -3.6674817,
       "priceAsOf": null,
-      "marketCap": 20156827648,
-      "trailingPE": 2.2470057,
+      "marketCap": 19417579520,
+      "trailingPE": 2.1645973,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 323,
       "fiftyTwoWeekLow": 130,
@@ -186874,7 +186742,7 @@
       "totalCash": 2763799040,
       "freeCashflow": -7497454592,
       "pegRatio": 0.02,
-      "priceToBook": 1.2562041,
+      "priceToBook": 1.2101331,
       "beta": 1.088,
       "dividendYield": 0.0422,
       "enterpriseValue": 22091614208,
@@ -186888,10 +186756,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 79.6
-        },
         {
           "d": "2024-12-16",
           "c": 76.9
@@ -188823,20 +188687,24 @@
         {
           "d": "2026-12-11",
           "c": 204.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 197
         }
       ]
     },
     "largan": {
       "symbol": "3008.TW",
       "currency": "TWD",
-      "price": 3895,
-      "previousClose": 4275,
-      "change": -380,
-      "changePercent": -8.888889,
+      "price": 3915,
+      "previousClose": 3895,
+      "change": 20,
+      "changePercent": 0.5134788,
       "priceAsOf": null,
-      "marketCap": 509458972672,
-      "trailingPE": 22.820484,
-      "forwardPE": 20.857452,
+      "marketCap": 512074940416,
+      "trailingPE": 22.937662,
+      "forwardPE": 20.96455,
       "fiftyTwoWeekHigh": 7995,
       "fiftyTwoWeekLow": 2020,
       "targetMean": 7050.263,
@@ -188857,7 +188725,7 @@
       "totalCash": 125308166144,
       "freeCashflow": 11357288448,
       "pegRatio": 9.15,
-      "priceToBook": 2.6628182,
+      "priceToBook": 2.6764913,
       "beta": 1.188,
       "dividendYield": 0.024,
       "enterpriseValue": 386346352640,
@@ -188871,10 +188739,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 2540
-        },
         {
           "d": "2024-12-16",
           "c": 2520
@@ -190806,20 +190670,24 @@
         {
           "d": "2026-12-11",
           "c": 3895
+        },
+        {
+          "d": "2026-12-14",
+          "c": 3915
         }
       ]
     },
     "genius": {
       "symbol": "3406.TW",
       "currency": "TWD",
-      "price": 627,
-      "previousClose": 696,
-      "change": -69,
-      "changePercent": -9.913794,
+      "price": 622,
+      "previousClose": 627,
+      "change": -5,
+      "changePercent": -0.7974481,
       "priceAsOf": null,
-      "marketCap": 74159996928,
-      "trailingPE": 18.430334,
-      "forwardPE": 15.4412775,
+      "marketCap": 73568608256,
+      "trailingPE": 18.283363,
+      "forwardPE": 15.318141,
       "fiftyTwoWeekHigh": 1330,
       "fiftyTwoWeekLow": 386,
       "targetMean": 1015.44446,
@@ -190840,7 +190708,7 @@
       "totalCash": 13280539648,
       "freeCashflow": 5277828608,
       "pegRatio": 1.83,
-      "priceToBook": 2.4864967,
+      "priceToBook": 2.4666681,
       "beta": 1.089,
       "dividendYield": 0.0271,
       "enterpriseValue": 62002634752,
@@ -190854,10 +190722,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 461.5
-        },
         {
           "d": "2024-12-16",
           "c": 452.5
@@ -192789,6 +192653,10 @@
         {
           "d": "2026-12-11",
           "c": 627
+        },
+        {
+          "d": "2026-12-14",
+          "c": 622
         }
       ]
     },
@@ -192889,14 +192757,14 @@
     "hcphotonics": {
       "symbol": "3450.TW",
       "currency": "TWD",
-      "price": 262,
-      "previousClose": 291,
-      "change": -29,
-      "changePercent": -9.965636,
+      "price": 249.5,
+      "previousClose": 262,
+      "change": -12.5,
+      "changePercent": -4.7709923,
       "priceAsOf": null,
-      "marketCap": 38168420352,
-      "trailingPE": 35.597824,
-      "forwardPE": 0.6876132,
+      "marketCap": 36347408384,
+      "trailingPE": 33.899456,
+      "forwardPE": 0.6548072,
       "fiftyTwoWeekHigh": 653,
       "fiftyTwoWeekLow": 234,
       "targetMean": 360,
@@ -192917,7 +192785,7 @@
       "totalCash": 4078558976,
       "freeCashflow": 439593888,
       "pegRatio": 1.42,
-      "priceToBook": 6.31006,
+      "priceToBook": 6.0090075,
       "beta": 1.745,
       "dividendYield": 0.0038,
       "enterpriseValue": 39010471936,
@@ -192931,10 +192799,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 257.5
-        },
         {
           "d": "2024-12-16",
           "c": 232
@@ -194866,20 +194730,24 @@
         {
           "d": "2026-12-11",
           "c": 262
+        },
+        {
+          "d": "2026-12-14",
+          "c": 249.5
         }
       ]
     },
     "luxnet": {
       "symbol": "6442.TW",
       "currency": "TWD",
-      "price": 898,
-      "previousClose": 997,
-      "change": -99,
-      "changePercent": -9.92979,
+      "price": 870,
+      "previousClose": 898,
+      "change": -28,
+      "changePercent": -3.11804,
       "priceAsOf": null,
-      "marketCap": 73292963840,
-      "trailingPE": 20.657925,
-      "forwardPE": 477.65958,
+      "marketCap": 71007657984,
+      "trailingPE": 20.013802,
+      "forwardPE": 462.76596,
       "fiftyTwoWeekHigh": 2540,
       "fiftyTwoWeekLow": 779,
       "targetMean": 3333,
@@ -194900,7 +194768,7 @@
       "totalCash": 8486103040,
       "freeCashflow": 2230218496,
       "pegRatio": 0.17,
-      "priceToBook": 4.7553234,
+      "priceToBook": 4.6070504,
       "beta": 1.365,
       "dividendYield": 0.0125,
       "enterpriseValue": 65819099136,
@@ -194914,10 +194782,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 627
-        },
         {
           "d": "2024-12-16",
           "c": 565
@@ -196849,6 +196713,10 @@
         {
           "d": "2026-12-11",
           "c": 898
+        },
+        {
+          "d": "2026-12-14",
+          "c": 870
         }
       ]
     },
@@ -196902,14 +196770,14 @@
     "ezconn": {
       "symbol": "4977.TW",
       "currency": "TWD",
-      "price": 120,
-      "previousClose": 133,
-      "change": -13,
-      "changePercent": -9.774436,
+      "price": 116,
+      "previousClose": 120,
+      "change": -4,
+      "changePercent": -3.3333335,
       "priceAsOf": null,
-      "marketCap": 10918780928,
-      "trailingPE": 23.762375,
-      "forwardPE": 27.210886,
+      "marketCap": 10554821632,
+      "trailingPE": 22.179731,
+      "forwardPE": 26.303856,
       "fiftyTwoWeekHigh": 273,
       "fiftyTwoWeekLow": 105,
       "targetMean": 132,
@@ -196930,7 +196798,7 @@
       "totalCash": 3987814912,
       "freeCashflow": -691164224,
       "pegRatio": 21.06,
-      "priceToBook": 2.0156887,
+      "priceToBook": 1.9484991,
       "beta": 1.004,
       "dividendYield": 0.0176,
       "enterpriseValue": 10451968000,
@@ -196944,10 +196812,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 137
-        },
         {
           "d": "2024-12-16",
           "c": 137.5
@@ -198879,6 +198743,10 @@
         {
           "d": "2026-12-11",
           "c": 120
+        },
+        {
+          "d": "2026-12-14",
+          "c": 116
         }
       ]
     },
@@ -198932,14 +198800,14 @@
     "ginnotec": {
       "symbol": "3149.TW",
       "currency": "TWD",
-      "price": 53.5,
-      "previousClose": 57,
-      "change": -3.5,
-      "changePercent": -6.140351,
+      "price": 58.8,
+      "previousClose": 53.5,
+      "change": 5.299999,
+      "changePercent": 9.906541,
       "priceAsOf": null,
-      "marketCap": 15313498112,
-      "trailingPE": 46.52174,
-      "forwardPE": -51.94175,
+      "marketCap": 16830535680,
+      "trailingPE": 51.130436,
+      "forwardPE": -57.08738,
       "fiftyTwoWeekHigh": 109,
       "fiftyTwoWeekLow": 32.2,
       "targetMean": 80,
@@ -198960,7 +198828,7 @@
       "totalCash": 4642263040,
       "freeCashflow": -1204373504,
       "pegRatio": null,
-      "priceToBook": 2.2478046,
+      "priceToBook": 2.4704843,
       "beta": 1.288,
       "dividendYield": 0,
       "enterpriseValue": 11339738112,
@@ -198974,10 +198842,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 31.1
-        },
         {
           "d": "2024-12-16",
           "c": 30.55
@@ -200909,20 +200773,24 @@
         {
           "d": "2026-12-11",
           "c": 53.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 58.8
         }
       ]
     },
     "innolux": {
       "symbol": "3481.TW",
       "currency": "TWD",
-      "price": 30.95,
-      "previousClose": 33.75,
-      "change": -2.7999992,
-      "changePercent": -8.296294,
+      "price": 29.65,
+      "previousClose": 30.95,
+      "change": -1.3000011,
+      "changePercent": -4.2003264,
       "priceAsOf": null,
-      "marketCap": 247265656832,
-      "trailingPE": 17.890173,
-      "forwardPE": 29.986534,
+      "marketCap": 236879691776,
+      "trailingPE": 17.138727,
+      "forwardPE": 28.727001,
       "fiftyTwoWeekHigh": 72.6,
       "fiftyTwoWeekLow": 12.35,
       "targetMean": 56.42,
@@ -200943,7 +200811,7 @@
       "totalCash": 109516079104,
       "freeCashflow": 15328993280,
       "pegRatio": 0.29,
-      "priceToBook": 1.0577942,
+      "priceToBook": 1.0133634,
       "beta": 1.518,
       "dividendYield": 0.0323,
       "enterpriseValue": 205815021568,
@@ -200957,10 +200825,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 15.35
-        },
         {
           "d": "2024-12-16",
           "c": 15.25
@@ -202892,19 +202756,23 @@
         {
           "d": "2026-12-11",
           "c": 30.95
+        },
+        {
+          "d": "2026-12-14",
+          "c": 29.65
         }
       ]
     },
     "signchip": {
       "symbol": "6451.TW",
       "currency": "TWD",
-      "price": 204.5,
-      "previousClose": 227,
-      "change": -22.5,
-      "changePercent": -9.911894,
+      "price": 195,
+      "previousClose": 204.5,
+      "change": -9.5,
+      "changePercent": -4.645477,
       "priceAsOf": null,
-      "marketCap": 23837132800,
-      "trailingPE": 818,
+      "marketCap": 22729785344,
+      "trailingPE": 780,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 756,
       "fiftyTwoWeekLow": 145,
@@ -202926,7 +202794,7 @@
       "totalCash": 8144333824,
       "freeCashflow": -2047644032,
       "pegRatio": null,
-      "priceToBook": 2.497222,
+      "priceToBook": 2.3812141,
       "beta": 0.638,
       "dividendYield": 0.0011,
       "enterpriseValue": 25860335616,
@@ -202940,10 +202808,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 242
-        },
         {
           "d": "2024-12-16",
           "c": 228.5
@@ -204875,6 +204739,10 @@
         {
           "d": "2026-12-11",
           "c": 204.5
+        },
+        {
+          "d": "2026-12-14",
+          "c": 195
         }
       ]
     },
@@ -204888,7 +204756,7 @@
       "priceAsOf": null,
       "marketCap": 3266857140224,
       "trailingPE": 22.959812,
-      "forwardPE": 18.175276,
+      "forwardPE": 18.157234,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
       "targetMean": 636.5469,
@@ -204923,10 +204791,6 @@
       "insiderNetTxnCount": 5,
       "insiderNetShares": 123720,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 447.27
-        },
         {
           "d": "2024-12-16",
           "c": 451.59
@@ -206934,7 +206798,7 @@
       "changePercent": -1.1508217,
       "priceAsOf": null,
       "marketCap": 3305241837568,
-      "trailingPE": 14.194826,
+      "trailingPE": 14.0391655,
       "forwardPE": 17.449646,
       "fiftyTwoWeekHigh": 408.61,
       "fiftyTwoWeekLow": 262.07,
@@ -206970,10 +206834,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 189.82
-        },
         {
           "d": "2024-12-16",
           "c": 196.66
@@ -209018,10 +208878,6 @@
       "insiderNetShares": -1353610,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 227.46
-        },
-        {
           "d": "2024-12-16",
           "c": 232.93
         },
@@ -211028,7 +210884,7 @@
       "changePercent": 5.8520956,
       "priceAsOf": null,
       "marketCap": 1757006921728,
-      "trailingPE": 23.096104,
+      "trailingPE": 23.4507,
       "forwardPE": 19.33012,
       "fiftyTwoWeekHigh": 779.82,
       "fiftyTwoWeekLow": 520.26,
@@ -211064,10 +210920,6 @@
       "insiderNetTxnCount": -38,
       "insiderNetShares": -212921,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 620.35
-        },
         {
           "d": "2024-12-16",
           "c": 624.24
@@ -213079,7 +212931,7 @@
       "forwardPE": 8.802608,
       "fiftyTwoWeekHigh": 250.25,
       "fiftyTwoWeekLow": 92.27,
-      "targetMean": 224.32585,
+      "targetMean": 222.4478,
       "targetHigh": 400,
       "targetLow": 100,
       "targetMedian": 225,
@@ -213111,10 +212963,6 @@
       "insiderNetTxnCount": -2,
       "insiderNetShares": -11075,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 173.39
-        },
         {
           "d": "2024-12-16",
           "c": 171.23
@@ -215122,8 +214970,8 @@
       "changePercent": -8.84572,
       "priceAsOf": null,
       "marketCap": 187558461440,
-      "trailingPE": 12.388797,
-      "forwardPE": 8.603838,
+      "trailingPE": 12.681281,
+      "forwardPE": 8.648274,
       "fiftyTwoWeekHigh": 595.51,
       "fiftyTwoWeekLow": 110.22,
       "targetMean": 477.24,
@@ -215158,10 +215006,6 @@
       "insiderNetTxnCount": -65,
       "insiderNetShares": -1961286,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 118.45
-        },
         {
           "d": "2024-12-16",
           "c": 119.27
@@ -217170,7 +217014,7 @@
       "priceAsOf": null,
       "marketCap": 55456239616,
       "trailingPE": 13.726384,
-      "forwardPE": 7.05501,
+      "forwardPE": 7.0894904,
       "fiftyTwoWeekHigh": 73.56,
       "fiftyTwoWeekLow": 19.84,
       "targetMean": 64.39238,
@@ -217205,10 +217049,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 546679,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 21.83
-        },
         {
           "d": "2024-12-16",
           "c": 21.85
@@ -219252,10 +219092,6 @@
       "insiderNetTxnCount": -19,
       "insiderNetShares": -236061,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 121.95
-        },
         {
           "d": "2024-12-16",
           "c": 126.1
@@ -221347,10 +221183,6 @@
       "insiderNetShares": -5284,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 49.2215
-        },
-        {
           "d": "2024-12-16",
           "c": 49.3575
         },
@@ -223358,7 +223190,7 @@
       "priceAsOf": null,
       "marketCap": 116970569728,
       "trailingPE": 26.719456,
-      "forwardPE": 7.798099,
+      "forwardPE": 7.937686,
       "fiftyTwoWeekHigh": 1145,
       "fiftyTwoWeekLow": 274.27,
       "targetMean": 975.875,
@@ -223393,10 +223225,6 @@
       "insiderNetTxnCount": -32,
       "insiderNetShares": -376409,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 95.75
-        },
         {
           "d": "2024-12-16",
           "c": 95.58
@@ -225404,7 +225232,7 @@
       "changePercent": 0.17555465,
       "priceAsOf": null,
       "marketCap": 97428365312,
-      "trailingPE": 5.2477007,
+      "trailingPE": 5.472506,
       "forwardPE": 2.412378,
       "fiftyTwoWeekHigh": 294.29874,
       "fiftyTwoWeekLow": 24.9375,
@@ -227291,7 +227119,7 @@
       "changePercent": 0.7594179,
       "priceAsOf": null,
       "marketCap": 97583677440,
-      "trailingPE": 59.20781,
+      "trailingPE": 60.073734,
       "forwardPE": 48.39916,
       "fiftyTwoWeekHigh": 1128.68,
       "fiftyTwoWeekLow": 739.81,
@@ -227327,10 +227155,6 @@
       "insiderNetTxnCount": -9,
       "insiderNetShares": -5336,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 965
-        },
         {
           "d": "2024-12-16",
           "c": 957.98
@@ -229338,8 +229162,8 @@
       "changePercent": 0.525334,
       "priceAsOf": null,
       "marketCap": 62618763264,
-      "trailingPE": 66.93415,
-      "forwardPE": 56.22988,
+      "trailingPE": 68.62869,
+      "forwardPE": 54.423656,
       "fiftyTwoWeekHigh": 208.14,
       "fiftyTwoWeekLow": 146.23,
       "targetMean": 222.39394,
@@ -229374,10 +229198,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -200,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 185.04
-        },
         {
           "d": "2024-12-16",
           "c": 185.47
@@ -231386,7 +231206,7 @@
       "priceAsOf": null,
       "marketCap": 84692869120,
       "trailingPE": 32.229645,
-      "forwardPE": 19.180809,
+      "forwardPE": 19.180523,
       "fiftyTwoWeekHigh": 172.29,
       "fiftyTwoWeekLow": 122.64,
       "targetMean": 182.96259,
@@ -231421,10 +231241,6 @@
       "insiderNetTxnCount": 10,
       "insiderNetShares": 519630,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 130.2
-        },
         {
           "d": "2024-12-16",
           "c": 130.19
@@ -233432,7 +233248,7 @@
       "changePercent": 1.30697,
       "priceAsOf": null,
       "marketCap": 27997714432,
-      "trailingPE": 18.573336,
+      "trailingPE": 18.487423,
       "forwardPE": 15.573272,
       "fiftyTwoWeekHigh": 951.96,
       "fiftyTwoWeekLow": 579.48,
@@ -233465,13 +233281,9 @@
       "shortPercentOfFloat": 0.0218,
       "shortRatio": 1.88,
       "sharesShort": 949383,
-      "insiderNetTxnCount": 6,
-      "insiderNetShares": -909,
+      "insiderNetTxnCount": 7,
+      "insiderNetShares": 41,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 479.28
-        },
         {
           "d": "2024-12-16",
           "c": 484.55
@@ -235479,7 +235291,7 @@
       "changePercent": -0.417662,
       "priceAsOf": null,
       "marketCap": 89814130688,
-      "trailingPE": 52.33275,
+      "trailingPE": 53.942986,
       "forwardPE": 27.439468,
       "fiftyTwoWeekHigh": 788.75,
       "fiftyTwoWeekLow": 408.36,
@@ -235515,10 +235327,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 337.6
-        },
         {
           "d": "2024-12-16",
           "c": 342.5
@@ -237526,7 +237334,7 @@
       "changePercent": 1.7744,
       "priceAsOf": null,
       "marketCap": 13541823488,
-      "trailingPE": 27.46417,
+      "trailingPE": 26.184784,
       "forwardPE": 13.65674,
       "fiftyTwoWeekHigh": 441.43,
       "fiftyTwoWeekLow": 142.37,
@@ -237562,10 +237370,6 @@
       "insiderNetTxnCount": 15,
       "insiderNetShares": 2722,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 137.78
-        },
         {
           "d": "2024-12-16",
           "c": 139.79
@@ -239609,10 +239413,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 332.01
-        },
         {
           "d": "2024-12-16",
           "c": 337.71
@@ -241704,10 +241504,6 @@
       "insiderNetShares": -547,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 453.62
-        },
-        {
           "d": "2024-12-16",
           "c": 455.82
         },
@@ -243750,10 +243546,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 13002,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 380.51
-        },
         {
           "d": "2024-12-16",
           "c": 378.92
@@ -245798,10 +245590,6 @@
       "insiderNetShares": -662,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 367.51
-        },
-        {
           "d": "2024-12-16",
           "c": 366.97
         },
@@ -247809,7 +247597,7 @@
       "priceAsOf": null,
       "marketCap": 12125775872,
       "trailingPE": 40.544376,
-      "forwardPE": 14.5635805,
+      "forwardPE": 14.56771,
       "fiftyTwoWeekHigh": 296.44,
       "fiftyTwoWeekLow": 134.8,
       "targetMean": 289.22223,
@@ -247844,10 +247632,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -27303,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 167.25
-        },
         {
           "d": "2024-12-16",
           "c": 167.17
@@ -249855,7 +249639,7 @@
       "changePercent": 0.465699,
       "priceAsOf": null,
       "marketCap": 42384408576,
-      "trailingPE": 31.574818,
+      "trailingPE": 30.794258,
       "forwardPE": 23.087189,
       "fiftyTwoWeekHigh": 497.36,
       "fiftyTwoWeekLow": 347.53,
@@ -249891,10 +249675,6 @@
       "insiderNetTxnCount": 4,
       "insiderNetShares": 3823,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 297.2
-        },
         {
           "d": "2024-12-16",
           "c": 296.09
@@ -251939,10 +251719,6 @@
       "insiderNetShares": -21948,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 17.17
-        },
-        {
           "d": "2024-12-16",
           "c": 16.95
         },
@@ -253949,8 +253725,8 @@
       "changePercent": 4.04161,
       "priceAsOf": null,
       "marketCap": 34446938112,
-      "trailingPE": 55.736237,
-      "forwardPE": 20.466017,
+      "trailingPE": 41.82616,
+      "forwardPE": 13.223025,
       "fiftyTwoWeekHigh": 637.51,
       "fiftyTwoWeekLow": 201.7,
       "targetMean": 382.4405,
@@ -253964,17 +253740,17 @@
       "grossMargin": 0.43359002,
       "operatingMargin": 0.15153,
       "revenueGrowthYoY": 0.33,
-      "earningsGrowthYoY": 10.286,
+      "earningsGrowthYoY": 10.296,
       "returnOnEquity": 0.28927,
       "returnOnAssets": 0.086840004,
-      "totalDebt": 3281349888,
+      "totalDebt": 3320052992,
       "totalCash": 2348421888,
-      "freeCashflow": 356370112,
+      "freeCashflow": 350984128,
       "pegRatio": 3.28,
-      "priceToBook": 11.280754,
+      "priceToBook": 10.989463,
       "beta": 1.393,
       "dividendYield": 0,
-      "enterpriseValue": 35418058752,
+      "enterpriseValue": 35418570752,
       "enterpriseToRevenue": 5.477,
       "enterpriseToEbitda": 30.259,
       "heldPercentInsiders": 0.0057099997,
@@ -253985,10 +253761,6 @@
       "insiderNetTxnCount": -34,
       "insiderNetShares": -67410,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 89.72
-        },
         {
           "d": "2024-12-16",
           "c": 91.14
@@ -256029,13 +255801,9 @@
       "shortPercentOfFloat": 0.0309,
       "shortRatio": 2,
       "sharesShort": 8876281,
-      "insiderNetTxnCount": -22,
-      "insiderNetShares": -1121322,
+      "insiderNetTxnCount": -21,
+      "insiderNetShares": -1111322,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 113.6
-        },
         {
           "d": "2024-12-16",
           "c": 114.65
@@ -258080,10 +257848,6 @@
       "insiderNetShares": -25295,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 216.61
-        },
-        {
           "d": "2024-12-16",
           "c": 216.31
         },
@@ -260127,10 +259891,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 26.29
-        },
-        {
           "d": "2024-12-16",
           "c": 25.75
         },
@@ -262138,7 +261898,7 @@
       "priceAsOf": null,
       "marketCap": 1379544448,
       "trailingPE": null,
-      "forwardPE": 277.94724,
+      "forwardPE": 1064.9707,
       "fiftyTwoWeekHigh": 96.36,
       "fiftyTwoWeekLow": 30.5,
       "targetMean": 51.8,
@@ -262170,13 +261930,9 @@
       "shortPercentOfFloat": 0.1183,
       "shortRatio": 1.72,
       "sharesShort": 4364328,
-      "insiderNetTxnCount": -3,
-      "insiderNetShares": -28752,
+      "insiderNetTxnCount": 1,
+      "insiderNetShares": -12547,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 72.53
-        },
         {
           "d": "2024-12-16",
           "c": 76.22
@@ -264184,7 +263940,7 @@
       "changePercent": 5.315927,
       "priceAsOf": null,
       "marketCap": 5998303744,
-      "trailingPE": 34.536034,
+      "trailingPE": 35.169724,
       "forwardPE": 17.895197,
       "fiftyTwoWeekHigh": 160.27,
       "fiftyTwoWeekLow": 53.41,
@@ -264220,10 +263976,6 @@
       "insiderNetTxnCount": -6,
       "insiderNetShares": -51745,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 42.5
-        },
         {
           "d": "2024-12-16",
           "c": 44.19
@@ -266232,7 +265984,7 @@
       "priceAsOf": null,
       "marketCap": 35248287744,
       "trailingPE": 25.950575,
-      "forwardPE": 18.754637,
+      "forwardPE": 18.566093,
       "fiftyTwoWeekHigh": 487.91,
       "fiftyTwoWeekLow": 182.16,
       "targetMean": 394,
@@ -266267,10 +266019,6 @@
       "insiderNetTxnCount": -10,
       "insiderNetShares": -25520,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 123.22
-        },
         {
           "d": "2024-12-16",
           "c": 129.48
@@ -268278,7 +268026,7 @@
       "changePercent": 4.799858,
       "priceAsOf": null,
       "marketCap": 3059792896,
-      "trailingPE": 16.819767,
+      "trailingPE": 16.918129,
       "forwardPE": 7.563399,
       "fiftyTwoWeekHigh": 135.8,
       "fiftyTwoWeekLow": 44.9,
@@ -268314,10 +268062,6 @@
       "insiderNetTxnCount": 13,
       "insiderNetShares": 41135,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 49.48
-        },
         {
           "d": "2024-12-16",
           "c": 50.11
@@ -270325,8 +270069,8 @@
       "changePercent": 0.83135,
       "priceAsOf": null,
       "marketCap": 87759544320,
-      "trailingPE": 40.58964,
-      "forwardPE": 22.385305,
+      "trailingPE": 41.246964,
+      "forwardPE": 22.38791,
       "fiftyTwoWeekHigh": 271.78,
       "fiftyTwoWeekLow": 83.95,
       "targetMean": 169.94444,
@@ -270361,10 +270105,6 @@
       "insiderNetTxnCount": -2,
       "insiderNetShares": -22974,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 48.15
-        },
         {
           "d": "2024-12-16",
           "c": 48.18
@@ -272409,10 +272149,6 @@
       "insiderNetShares": -846007,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 167.67
-        },
-        {
           "d": "2024-12-16",
           "c": 172.47
         },
@@ -274453,12 +274189,8 @@
       "shortRatio": 2.28,
       "sharesShort": 2801646,
       "insiderNetTxnCount": -3,
-      "insiderNetShares": -67494,
+      "insiderNetShares": -69844,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 267.19
-        },
         {
           "d": "2024-12-16",
           "c": 265.63
@@ -276467,7 +276199,7 @@
       "priceAsOf": null,
       "marketCap": 59698388992,
       "trailingPE": 229.65277,
-      "forwardPE": 51.855316,
+      "forwardPE": 51.949482,
       "fiftyTwoWeekHigh": 300.68,
       "fiftyTwoWeekLow": 98.01,
       "targetMean": 268.23645,
@@ -276502,10 +276234,6 @@
       "insiderNetTxnCount": -43,
       "insiderNetShares": -1349837,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 153.03
-        },
         {
           "d": "2024-12-16",
           "c": 155.82
@@ -278513,8 +278241,8 @@
       "changePercent": -0.5749949,
       "priceAsOf": null,
       "marketCap": 433299947520,
-      "trailingPE": 118.30921,
-      "forwardPE": 70.07774,
+      "trailingPE": 120.69128,
+      "forwardPE": 70.662895,
       "fiftyTwoWeekHigh": 212.94,
       "fiftyTwoWeekLow": 106.37,
       "targetMean": 223.06032,
@@ -278549,10 +278277,6 @@
       "insiderNetTxnCount": -23,
       "insiderNetShares": -1239323,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 76.07
-        },
         {
           "d": "2024-12-16",
           "c": 75.75
@@ -280593,13 +280317,9 @@
       "shortPercentOfFloat": 0.0293,
       "shortRatio": 2.47,
       "sharesShort": 29702089,
-      "insiderNetTxnCount": -75,
-      "insiderNetShares": -1671229,
+      "insiderNetTxnCount": -76,
+      "insiderNetShares": -1671631,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 92.005
-        },
         {
           "d": "2024-12-16",
           "c": 97.05
@@ -282644,10 +282364,6 @@
       "insiderNetShares": 421266,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 196.56
-        },
-        {
           "d": "2024-12-16",
           "c": 202.5
         },
@@ -284687,13 +284403,9 @@
       "shortPercentOfFloat": 0.0358,
       "shortRatio": 1.08,
       "sharesShort": 3849806,
-      "insiderNetTxnCount": -14,
-      "insiderNetShares": -5280,
+      "insiderNetTxnCount": -13,
+      "insiderNetShares": -5103,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 198.54
-        },
         {
           "d": "2024-12-16",
           "c": 204.41
@@ -286701,8 +286413,8 @@
       "changePercent": -0.39739087,
       "priceAsOf": null,
       "marketCap": 34205605888,
-      "trailingPE": 87.27679,
-      "forwardPE": 44.62146,
+      "trailingPE": 106.25,
+      "forwardPE": 43.888004,
       "fiftyTwoWeekHigh": 244.99,
       "fiftyTwoWeekLow": 62.66,
       "targetMean": 226.61452,
@@ -286723,7 +286435,7 @@
       "totalCash": 2251000064,
       "freeCashflow": 1035249984,
       "pegRatio": 1.04,
-      "priceToBook": 4.901346,
+      "priceToBook": 4.8452253,
       "beta": 0.702,
       "dividendYield": 0,
       "enterpriseValue": 32005605376,
@@ -286734,13 +286446,9 @@
       "shortPercentOfFloat": 0.048600003,
       "shortRatio": 1.41,
       "sharesShort": 7266922,
-      "insiderNetTxnCount": -5,
-      "insiderNetShares": -208168,
+      "insiderNetTxnCount": -7,
+      "insiderNetShares": -213142,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 81.99
-        },
         {
           "d": "2024-12-16",
           "c": 84.76
@@ -288799,10 +288507,10 @@
       "forwardPE": 161.2802,
       "fiftyTwoWeekHigh": 498.83,
       "fiftyTwoWeekLow": 297.38,
-      "targetMean": 408.23373,
+      "targetMean": 406.72208,
       "targetHigh": 600,
       "targetLow": 128.11,
-      "targetMedian": 435,
+      "targetMedian": 430,
       "recommendationMean": 2.31915,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 43,
@@ -288831,10 +288539,6 @@
       "insiderNetTxnCount": -2,
       "insiderNetShares": -5502,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 436.23
-        },
         {
           "d": "2024-12-16",
           "c": 463.02
@@ -290842,7 +290546,7 @@
       "changePercent": -1.5326862,
       "priceAsOf": null,
       "marketCap": 19085772800,
-      "trailingPE": 149.90477,
+      "trailingPE": 143.09091,
       "forwardPE": 28.99859,
       "fiftyTwoWeekHigh": 73.97,
       "fiftyTwoWeekLow": 30.325,
@@ -290878,10 +290582,6 @@
       "insiderNetTxnCount": -25,
       "insiderNetShares": -177498,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 26.87
-        },
         {
           "d": "2024-12-16",
           "c": 26.98
@@ -292928,10 +292628,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 74.4333
-        },
-        {
           "d": "2024-12-16",
           "c": 75.8133
         },
@@ -294938,7 +294634,7 @@
       "changePercent": 3.2745674,
       "priceAsOf": null,
       "marketCap": null,
-      "trailingPE": 27.765106,
+      "trailingPE": 23.05605,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 671.83,
       "fiftyTwoWeekLow": 338.06,
@@ -294974,10 +294670,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 249.49
-        },
         {
           "d": "2024-12-16",
           "c": 253.25
@@ -297022,10 +296714,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-13",
-          "c": 6051.0898
-        },
-        {
           "d": "2024-12-16",
           "c": 6074.0801
         },
@@ -299026,13 +298714,13 @@
     "tw50": {
       "symbol": "0050.TW",
       "currency": "TWD",
-      "price": 86.15,
-      "previousClose": 91.1,
-      "change": -4.949997,
-      "changePercent": -5.433586,
+      "price": 87.05,
+      "previousClose": 86.15,
+      "change": 0.9000015,
+      "changePercent": 1.0446912,
       "priceAsOf": null,
       "marketCap": null,
-      "trailingPE": 22.527197,
+      "trailingPE": 22.762537,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 116.6,
       "fiftyTwoWeekLow": 61.55,
@@ -299068,10 +298756,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 48.825
-        },
         {
           "d": "2024-12-16",
           "c": 49.025
@@ -301007,16 +300691,20 @@
         {
           "d": "2026-12-11",
           "c": 86.15
+        },
+        {
+          "d": "2026-12-14",
+          "c": 87.05
         }
       ]
     },
     "twii": {
       "symbol": "^TWII",
       "currency": "TWD",
-      "price": 36814.39,
-      "previousClose": 38880.1,
-      "change": -2065.711,
-      "changePercent": -5.313029,
+      "price": 37028.17,
+      "previousClose": 36814.39,
+      "change": 213.78125,
+      "changePercent": 0.5807002,
       "priceAsOf": null,
       "marketCap": null,
       "trailingPE": null,
@@ -301055,10 +300743,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-13",
-          "c": 23020.4805
-        },
         {
           "d": "2024-12-16",
           "c": 23039.9004
@@ -302990,6 +302674,10 @@
         {
           "d": "2026-12-11",
           "c": 36814.3906
+        },
+        {
+          "d": "2026-12-14",
+          "c": 37028.1719
         }
       ]
     }
