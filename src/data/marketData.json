@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T00:36:14.732Z",
+  "fetchedAt": "2026-12-21T00:59:21.515Z",
   "historyDays": 730,
   "quotes": {
     "nvidia": {
@@ -7,8 +7,8 @@
       "currency": "USD",
       "price": 141.22,
       "previousClose": 137.77,
-      "change": 3.449997,
-      "changePercent": 2.5041711,
+      "change": 3.45,
+      "changePercent": 2.50417,
       "priceAsOf": null,
       "marketCap": 3389279961088,
       "trailingPE": 14.802936,
@@ -47,10 +47,6 @@
       "insiderNetTxnCount": 7,
       "insiderNetShares": -3621968,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 134.7
-        },
         {
           "d": "2024-12-23",
           "c": 139.67
@@ -2066,7 +2062,7 @@
       "targetHigh": 1250,
       "targetLow": 500,
       "targetMedian": 650,
-      "recommendationMean": 1.33333,
+      "recommendationMean": 1.35185,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 49,
       "profitMargin": 0.16769,
@@ -2094,10 +2090,6 @@
       "insiderNetTxnCount": -13,
       "insiderNetShares": -217505,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 119.21
-        },
         {
           "d": "2024-12-23",
           "c": 124.6
@@ -4142,10 +4134,6 @@
       "insiderNetShares": 255263,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 19.52
-        },
-        {
           "d": "2024-12-23",
           "c": 20.2
         },
@@ -6185,13 +6173,9 @@
       "shortPercentOfFloat": 0.0128999995,
       "shortRatio": 1.86,
       "sharesShort": 60409816,
-      "insiderNetTxnCount": -8,
-      "insiderNetShares": -1434539,
+      "insiderNetTxnCount": -7,
+      "insiderNetShares": -780298,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 220.79
-        },
         {
           "d": "2024-12-23",
           "c": 232.35
@@ -8195,8 +8179,8 @@
       "currency": "USD",
       "price": 175.2,
       "previousClose": 176.685,
-      "change": -1.4850006,
-      "changePercent": -0.84047914,
+      "change": -1.485,
+      "changePercent": -0.840479,
       "priceAsOf": null,
       "marketCap": 157555392512,
       "trailingPE": 109.5,
@@ -8235,10 +8219,6 @@
       "insiderNetTxnCount": -11,
       "insiderNetShares": -96513,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 111.9
-        },
         {
           "d": "2024-12-23",
           "c": 113.76
@@ -10283,10 +10263,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 3235
-        },
-        {
           "d": "2024-12-23",
           "c": 3315
         },
@@ -12265,10 +12241,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 1350
-        },
         {
           "d": "2024-12-23",
           "c": 1355
@@ -14249,10 +14221,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 1390
-        },
-        {
           "d": "2024-12-23",
           "c": 1410
         },
@@ -16191,8 +16159,8 @@
       "currency": "USD",
       "price": 806.37,
       "previousClose": 859.81,
-      "change": -53.440002,
-      "changePercent": -6.215327,
+      "change": -53.44,
+      "changePercent": -6.21533,
       "priceAsOf": null,
       "marketCap": 911726346240,
       "trailingPE": 7.755795,
@@ -16203,7 +16171,7 @@
       "targetHigh": 3000,
       "targetLow": 361,
       "targetMedian": 1200,
-      "recommendationMean": 1.4375,
+      "recommendationMean": 1.45833,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 45,
       "profitMargin": 0.69306,
@@ -16214,15 +16182,15 @@
       "returnOnEquity": 1.04476,
       "returnOnAssets": 0.51945,
       "totalDebt": 4744000000,
-      "totalCash": 71404003328,
-      "freeCashflow": 43818373120,
+      "totalCash": 74913996800,
+      "freeCashflow": 47328374784,
       "pegRatio": 0.1,
-      "priceToBook": 4.964385,
+      "priceToBook": 4.9687595,
       "beta": 2.46,
       "dividendYield": 0.0007,
-      "enterpriseValue": 847763603456,
-      "enterpriseToRevenue": 4.629,
-      "enterpriseToEbitda": 5.44,
+      "enterpriseValue": 841556361216,
+      "enterpriseToRevenue": 4.595,
+      "enterpriseToEbitda": 5.4,
       "heldPercentInsiders": 0.0026800002,
       "heldPercentInstitutions": 0.79934996,
       "shortPercentOfFloat": 0.0216,
@@ -16231,10 +16199,6 @@
       "insiderNetTxnCount": -10,
       "insiderNetShares": -205721,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 90.12
-        },
         {
           "d": "2024-12-23",
           "c": 89.72
@@ -18236,12 +18200,12 @@
     "skhynix": {
       "symbol": "000660.KS",
       "currency": "KRW",
-      "price": 1225000,
-      "previousClose": 1224000,
-      "change": 1000,
-      "changePercent": 0.08169935,
+      "price": 1219000,
+      "previousClose": 1225000,
+      "change": -6000,
+      "changePercent": -0.48979592,
       "priceAsOf": null,
-      "marketCap": 863837309894656,
+      "marketCap": 859606297346048,
       "trailingPE": null,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 2987000,
@@ -18278,10 +18242,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 168500
-        },
         {
           "d": "2024-12-23",
           "c": 169600
@@ -20213,18 +20173,22 @@
         {
           "d": "2026-12-18",
           "c": 1225000
+        },
+        {
+          "d": "2026-12-21",
+          "c": 1219000
         }
       ]
     },
     "samsung": {
       "symbol": "005930.KS",
       "currency": "KRW",
-      "price": 178100,
-      "previousClose": 179000,
-      "change": -900,
-      "changePercent": -0.5027933,
+      "price": 178900,
+      "previousClose": 178100,
+      "change": 800,
+      "changePercent": 0.44918585,
       "priceAsOf": null,
-      "marketCap": 1159774313906176,
+      "marketCap": 1164983840800768,
       "trailingPE": null,
       "forwardPE": null,
       "fiftyTwoWeekHigh": 374500,
@@ -20261,10 +20225,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 53000
-        },
         {
           "d": "2024-12-23",
           "c": 53500
@@ -22196,6 +22156,10 @@
         {
           "d": "2026-12-18",
           "c": 178100
+        },
+        {
+          "d": "2026-12-21",
+          "c": 178900
         }
       ]
     },
@@ -22244,10 +22208,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 30.4
-        },
         {
           "d": "2024-12-23",
           "c": 31
@@ -24228,10 +24188,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 15
-        },
-        {
           "d": "2024-12-23",
           "c": 15.2
         },
@@ -26211,10 +26167,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 1035
-        },
-        {
           "d": "2024-12-23",
           "c": 1080
         },
@@ -28161,10 +28113,10 @@
       "forwardPE": 22.407974,
       "fiftyTwoWeekHigh": 1999.96,
       "fiftyTwoWeekLow": 1050,
-      "targetMean": 1960.0333,
-      "targetHigh": 2804.401,
-      "targetLow": 825.3921,
-      "targetMedian": 2027.8566,
+      "targetMean": 1964.2246,
+      "targetHigh": 2810.3977,
+      "targetLow": 827.1571,
+      "targetMedian": 2032.193,
       "recommendationMean": 1.36585,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 16,
@@ -28193,10 +28145,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 705.68
-        },
         {
           "d": "2024-12-23",
           "c": 721.04
@@ -30204,7 +30152,7 @@
       "changePercent": 0.5175008,
       "priceAsOf": null,
       "marketCap": 258382495744,
-      "trailingPE": 26.011095,
+      "trailingPE": 25.867615,
       "forwardPE": 13.238773,
       "fiftyTwoWeekHigh": 739.67,
       "fiftyTwoWeekLow": 255.96,
@@ -30240,10 +30188,6 @@
       "insiderNetTxnCount": 5,
       "insiderNetShares": 323279,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 163.59
-        },
         {
           "d": "2024-12-23",
           "c": 167.46
@@ -32247,8 +32191,8 @@
       "currency": "USD",
       "price": 197.18,
       "previousClose": 199.65,
-      "change": -2.4700012,
-      "changePercent": -1.2371657,
+      "change": -2.47,
+      "changePercent": -1.23717,
       "priceAsOf": null,
       "marketCap": 246311518208,
       "trailingPE": 29.38599,
@@ -32287,10 +32231,6 @@
       "insiderNetTxnCount": 5,
       "insiderNetShares": -44346,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 71.79
-        },
         {
           "d": "2024-12-23",
           "c": 73.8
@@ -34294,8 +34234,8 @@
       "currency": "USD",
       "price": 152.82,
       "previousClose": 151.3,
-      "change": 1.5200043,
-      "changePercent": 1.0046294,
+      "change": 1.52,
+      "changePercent": 1.00463,
       "priceAsOf": null,
       "marketCap": 199118733312,
       "trailingPE": 38.396988,
@@ -34334,10 +34274,6 @@
       "insiderNetTxnCount": -13,
       "insiderNetShares": 410360,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 62.937
-        },
         {
           "d": "2024-12-23",
           "c": 64.799
@@ -36382,10 +36318,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 157.5
-        },
-        {
           "d": "2024-12-23",
           "c": 160.5
         },
@@ -38364,10 +38296,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 110.9524
-        },
         {
           "d": "2024-12-23",
           "c": 110
@@ -40348,10 +40276,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 141
-        },
-        {
           "d": "2024-12-23",
           "c": 145.5
         },
@@ -42331,10 +42255,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 111
-        },
-        {
           "d": "2024-12-23",
           "c": 117.5
         },
@@ -44313,10 +44233,6 @@
       "insiderNetTxnCount": -6,
       "insiderNetShares": 859779,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 25.27
-        },
         {
           "d": "2024-12-23",
           "c": 26.27
@@ -46361,10 +46277,6 @@
       "insiderNetShares": -568443,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 58.52
-        },
-        {
           "d": "2024-12-23",
           "c": 58.98
         },
@@ -48407,10 +48319,6 @@
       "insiderNetTxnCount": -38,
       "insiderNetShares": -8106515,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 112.81
-        },
         {
           "d": "2024-12-23",
           "c": 113.09
@@ -50455,10 +50363,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 757
-        },
-        {
           "d": "2024-12-23",
           "c": 763
         },
@@ -52434,13 +52338,9 @@
       "shortPercentOfFloat": 0.0698,
       "shortRatio": 1.56,
       "sharesShort": 9318514,
-      "insiderNetTxnCount": -14,
-      "insiderNetShares": -799800,
+      "insiderNetTxnCount": -13,
+      "insiderNetShares": -799114,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 132.17
-        },
         {
           "d": "2024-12-23",
           "c": 135.57
@@ -54485,10 +54385,6 @@
       "insiderNetShares": -766283,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 68.51
-        },
-        {
           "d": "2024-12-23",
           "c": 68.92
         },
@@ -56491,8 +56387,8 @@
       "currency": "USD",
       "price": 480.88,
       "previousClose": 474.32,
-      "change": 6.5599976,
-      "changePercent": 1.383032,
+      "change": 6.56,
+      "changePercent": 1.38303,
       "priceAsOf": null,
       "marketCap": 91506065408,
       "trailingPE": 115.31895,
@@ -56510,7 +56406,7 @@
       "grossMargin": 0.83378,
       "operatingMargin": 0.14455,
       "revenueGrowthYoY": 0.159,
-      "earningsGrowthYoY": -0.65,
+      "earningsGrowthYoY": -0.649,
       "returnOnEquity": 0.02678,
       "returnOnAssets": 0.018339999,
       "totalDebt": 10822891520,
@@ -56520,9 +56416,9 @@
       "priceToBook": 2.9930787,
       "beta": 1.201,
       "dividendYield": 0,
-      "enterpriseValue": 98841968640,
-      "enterpriseToRevenue": 10.113,
-      "enterpriseToEbitda": 30.554,
+      "enterpriseValue": 98728370176,
+      "enterpriseToRevenue": 10.101,
+      "enterpriseToEbitda": 40.096,
       "heldPercentInsiders": 0.027709998,
       "heldPercentInstitutions": 0.94481003,
       "shortPercentOfFloat": 0.0277,
@@ -56531,10 +56427,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -1143,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 492.18
-        },
         {
           "d": "2024-12-23",
           "c": 492.58
@@ -58626,10 +58518,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 771
-        },
-        {
           "d": "2024-12-23",
           "c": 772
         },
@@ -60608,10 +60496,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -177000,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 35.29
-        },
         {
           "d": "2024-12-23",
           "c": 35.495
@@ -62656,10 +62540,6 @@
       "insiderNetShares": 142519,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 143.67
-        },
-        {
           "d": "2024-12-23",
           "c": 144.11
         },
@@ -64703,10 +64583,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 1870
-        },
-        {
           "d": "2024-12-23",
           "c": 1925
         },
@@ -66686,10 +66562,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 613.9321
-        },
-        {
           "d": "2024-12-23",
           "c": 607.0007
         },
@@ -68668,10 +68540,6 @@
       "insiderNetTxnCount": 12,
       "insiderNetShares": 314676,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 97.67
-        },
         {
           "d": "2024-12-23",
           "c": 99.02
@@ -70676,7 +70544,7 @@
       "price": 691.19,
       "previousClose": 699.42,
       "change": -8.22998,
-      "changePercent": -1.1766865,
+      "changePercent": -1.17669,
       "priceAsOf": null,
       "marketCap": 62680506368,
       "trailingPE": null,
@@ -70715,10 +70583,6 @@
       "insiderNetTxnCount": 6,
       "insiderNetShares": 292322,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 85.08
-        },
         {
           "d": "2024-12-23",
           "c": 83.22
@@ -72763,10 +72627,6 @@
       "insiderNetShares": 78160,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 221.26
-        },
-        {
           "d": "2024-12-23",
           "c": 220.89
         },
@@ -74810,10 +74670,6 @@
       "insiderNetShares": -64921,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 37.82
-        },
-        {
           "d": "2024-12-23",
           "c": 36.72
         },
@@ -76816,8 +76672,8 @@
       "currency": "USD",
       "price": 26.06,
       "previousClose": 25.44,
-      "change": 0.61999893,
-      "changePercent": 2.4371026,
+      "change": 0.619999,
+      "changePercent": 2.4371,
       "priceAsOf": null,
       "marketCap": 17179465728,
       "trailingPE": 5.4978905,
@@ -76856,10 +76712,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -398285,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 31.59
-        },
         {
           "d": "2024-12-23",
           "c": 32.4
@@ -78904,10 +78756,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 106
-        },
-        {
           "d": "2024-12-23",
           "c": 108
         },
@@ -80886,10 +80734,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 885.076
-        },
         {
           "d": "2024-12-23",
           "c": 888.4286
@@ -82870,10 +82714,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 277.5
-        },
-        {
           "d": "2024-12-23",
           "c": 289
         },
@@ -84853,10 +84693,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 49.45
-        },
-        {
           "d": "2024-12-23",
           "c": 50.2
         },
@@ -86799,7 +86635,7 @@
       "changePercent": 3.0092592,
       "priceAsOf": null,
       "marketCap": 3131523727360,
-      "trailingPE": 13.157895,
+      "trailingPE": 13.550548,
       "forwardPE": 8.947748,
       "fiftyTwoWeekHigh": 314,
       "fiftyTwoWeekLow": 187.5,
@@ -86835,10 +86671,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 181
-        },
         {
           "d": "2024-12-23",
           "c": 185.5
@@ -88818,10 +88650,6 @@
       "insiderNetTxnCount": 11,
       "insiderNetShares": 3221,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 120.04
-        },
         {
           "d": "2024-12-23",
           "c": 117.74
@@ -90825,8 +90653,8 @@
       "currency": "USD",
       "price": 1537.67,
       "previousClose": 1539.97,
-      "change": -2.2999268,
-      "changePercent": -0.14934881,
+      "change": -2.29993,
+      "changePercent": -0.149349,
       "priceAsOf": null,
       "marketCap": 74989092864,
       "trailingPE": 84.813576,
@@ -90865,10 +90693,6 @@
       "insiderNetTxnCount": -14,
       "insiderNetShares": -46641,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 593.22
-        },
         {
           "d": "2024-12-23",
           "c": 617.28
@@ -92913,10 +92737,6 @@
       "insiderNetShares": 4938,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 338.12
-        },
-        {
           "d": "2024-12-23",
           "c": 337.71
         },
@@ -94960,10 +94780,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 412
-        },
-        {
           "d": "2024-12-23",
           "c": 420
         },
@@ -96942,10 +96758,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 99.5
-        },
         {
           "d": "2024-12-23",
           "c": 100
@@ -98926,10 +98738,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 30.1
-        },
-        {
           "d": "2024-12-23",
           "c": 30.6
         },
@@ -100908,10 +100716,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 118.5
-        },
         {
           "d": "2024-12-23",
           "c": 118.5
@@ -102892,10 +102696,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 402.5
-        },
-        {
           "d": "2024-12-23",
           "c": 404.5
         },
@@ -104874,10 +104674,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 634
-        },
         {
           "d": "2024-12-23",
           "c": 636
@@ -106999,10 +106795,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 1425
-        },
-        {
           "d": "2024-12-23",
           "c": 1495
         },
@@ -108981,10 +108773,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 1519,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 186.87
-        },
         {
           "d": "2024-12-23",
           "c": 190.14
@@ -111028,10 +110816,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 239.75
-        },
         {
           "d": "2024-12-23",
           "c": 239.1
@@ -113116,14 +112900,14 @@
     "ibiden": {
       "symbol": "4062.T",
       "currency": "JPY",
-      "price": 6027,
-      "previousClose": 5935,
-      "change": 92,
-      "changePercent": 1.5501263,
+      "price": 6023,
+      "previousClose": 6027,
+      "change": -4,
+      "changePercent": -0.066357,
       "priceAsOf": null,
-      "marketCap": 3439338192896,
-      "trailingPE": 40.944294,
-      "forwardPE": 19.50738,
+      "marketCap": 3437055705088,
+      "trailingPE": 40.91712,
+      "forwardPE": 19.494434,
       "fiftyTwoWeekHigh": 13740,
       "fiftyTwoWeekLow": 3013.75,
       "targetMean": 11577.777,
@@ -113144,7 +112928,7 @@
       "totalCash": 420487004160,
       "freeCashflow": 154396868608,
       "pegRatio": 2.81,
-      "priceToBook": 5.649347,
+      "priceToBook": 5.6455975,
       "beta": 1.843,
       "dividendYield": 0.0033000002,
       "enterpriseValue": 3195957149696,
@@ -113158,10 +112942,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 1090.75
-        },
         {
           "d": "2024-12-23",
           "c": 1134.25
@@ -115093,20 +114873,24 @@
         {
           "d": "2026-12-18",
           "c": 6027
+        },
+        {
+          "d": "2026-12-21",
+          "c": 6023
         }
       ]
     },
     "advantest": {
       "symbol": "6857.T",
       "currency": "JPY",
-      "price": 29285,
-      "previousClose": 27905,
-      "change": 1380,
-      "changePercent": 4.9453506,
+      "price": 29580,
+      "previousClose": 29285,
+      "change": 295,
+      "changePercent": 1.0075136,
       "priceAsOf": null,
-      "marketCap": 21009010786304,
-      "trailingPE": 37.167007,
-      "forwardPE": 123.18597,
+      "marketCap": 21220642783232,
+      "trailingPE": 37.541405,
+      "forwardPE": 124.42687,
       "fiftyTwoWeekHigh": 41990,
       "fiftyTwoWeekLow": 19540,
       "targetMean": 43910,
@@ -115127,7 +114911,7 @@
       "totalCash": 401784995840,
       "freeCashflow": 408247238656,
       "pegRatio": 0.74,
-      "priceToBook": 18.462793,
+      "priceToBook": 18.648777,
       "beta": 1.322,
       "dividendYield": 0.0033000002,
       "enterpriseValue": 20847850946560,
@@ -115141,10 +114925,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 8609
-        },
         {
           "d": "2024-12-23",
           "c": 9000
@@ -117076,20 +116856,24 @@
         {
           "d": "2026-12-18",
           "c": 29285
+        },
+        {
+          "d": "2026-12-21",
+          "c": 29580
         }
       ]
     },
     "tel": {
       "symbol": "8035.T",
       "currency": "JPY",
-      "price": 8606,
-      "previousClose": 8593,
-      "change": 13,
-      "changePercent": 0.15128593,
+      "price": 8489,
+      "previousClose": 8606,
+      "change": -117,
+      "changePercent": -1.3593587,
       "priceAsOf": null,
-      "marketCap": 19424048316416,
-      "trailingPE": 48.302185,
-      "forwardPE": 6.7223873,
+      "marketCap": 19159974936576,
+      "trailingPE": 47.645508,
+      "forwardPE": 6.6309953,
       "fiftyTwoWeekHigh": 16252,
       "fiftyTwoWeekLow": 6494,
       "targetMean": 14328.571,
@@ -117110,7 +116894,7 @@
       "totalCash": 579761995776,
       "freeCashflow": 500626620416,
       "pegRatio": 10.13,
-      "priceToBook": 8.876118,
+      "priceToBook": 8.7554455,
       "beta": 1.454,
       "dividendYield": 0.018099999,
       "enterpriseValue": 18900339130368,
@@ -117124,10 +116908,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 4660
-        },
         {
           "d": "2024-12-23",
           "c": 4721
@@ -119059,20 +118839,24 @@
         {
           "d": "2026-12-18",
           "c": 8606
+        },
+        {
+          "d": "2026-12-21",
+          "c": 8491
         }
       ]
     },
     "disco": {
       "symbol": "6146.T",
       "currency": "JPY",
-      "price": 46630,
-      "previousClose": 46810,
-      "change": -180,
-      "changePercent": -0.38453323,
+      "price": 47250,
+      "previousClose": 46630,
+      "change": 620,
+      "changePercent": 1.3296161,
       "priceAsOf": null,
-      "marketCap": 5059701112832,
-      "trailingPE": 31.831959,
-      "forwardPE": 34.263084,
+      "marketCap": 5126975651840,
+      "trailingPE": 32.130398,
+      "forwardPE": 34.71865,
       "fiftyTwoWeekHigh": 91680,
       "fiftyTwoWeekLow": 37210,
       "targetMean": 70631.58,
@@ -119093,7 +118877,7 @@
       "totalCash": 342410985472,
       "freeCashflow": 151250993152,
       "pegRatio": 1.24,
-      "priceToBook": 8.049556,
+      "priceToBook": 8.156584,
       "beta": 1.104,
       "dividendYield": 0.0121,
       "enterpriseValue": 4717733216256,
@@ -119107,10 +118891,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 41540
-        },
         {
           "d": "2024-12-23",
           "c": 42500
@@ -121042,6 +120822,10 @@
         {
           "d": "2026-12-18",
           "c": 46630
+        },
+        {
+          "d": "2026-12-21",
+          "c": 47250
         }
       ]
     },
@@ -121137,10 +120921,6 @@
       "insiderNetTxnCount": -10,
       "insiderNetShares": -26773,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 301.47
-        },
         {
           "d": "2024-12-23",
           "c": 304.41
@@ -123185,10 +122965,6 @@
       "insiderNetShares": -25118,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 83.36
-        },
-        {
           "d": "2024-12-23",
           "c": 83.36
         },
@@ -125232,10 +125008,6 @@
       "insiderNetShares": -3000,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 167.25
-        },
-        {
           "d": "2024-12-23",
           "c": 174.27
         },
@@ -127238,8 +127010,8 @@
       "currency": "USD",
       "price": 53.34,
       "previousClose": 54.82,
-      "change": -1.4799995,
-      "changePercent": -2.6997437,
+      "change": -1.48,
+      "changePercent": -2.69974,
       "priceAsOf": null,
       "marketCap": 4853940224,
       "trailingPE": null,
@@ -127278,10 +127050,6 @@
       "insiderNetTxnCount": -1,
       "insiderNetShares": -591454,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 19.07
-        },
         {
           "d": "2024-12-23",
           "c": 19.78
@@ -130656,10 +130424,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 110.5
-        },
-        {
           "d": "2024-12-23",
           "c": 110.5
         },
@@ -132686,10 +132450,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 3350
-        },
-        {
           "d": "2024-12-23",
           "c": 3335
         },
@@ -134669,10 +134429,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 464
-        },
-        {
           "d": "2024-12-23",
           "c": 479.5
         },
@@ -136612,7 +136368,7 @@
       "price": 71.8,
       "previousClose": 70.8,
       "change": 1,
-      "changePercent": 1.4124293,
+      "changePercent": 1.41243,
       "priceAsOf": null,
       "marketCap": 27950626816,
       "trailingPE": 42.485207,
@@ -136651,10 +136407,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -3384,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 65.5
-        },
         {
           "d": "2024-12-23",
           "c": 66.63
@@ -138699,10 +138451,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 31.39
-        },
-        {
           "d": "2024-12-23",
           "c": 31.54
         },
@@ -140725,8 +140473,8 @@
       "currency": "USD",
       "price": 97.47,
       "previousClose": 95.55,
-      "change": 1.9199982,
-      "changePercent": 2.009417,
+      "change": 1.92,
+      "changePercent": 2.00942,
       "priceAsOf": null,
       "marketCap": 10438645760,
       "trailingPE": 40.27686,
@@ -140765,10 +140513,6 @@
       "insiderNetTxnCount": -3,
       "insiderNetShares": -15000,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 52.58
-        },
         {
           "d": "2024-12-23",
           "c": 53.97
@@ -142813,10 +142557,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 190.5
-        },
-        {
           "d": "2024-12-23",
           "c": 192.5
         },
@@ -144795,10 +144535,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 149.5
-        },
         {
           "d": "2024-12-23",
           "c": 152.5
@@ -146779,10 +146515,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 95.8291
-        },
-        {
           "d": "2024-12-23",
           "c": 95.6369
         },
@@ -148761,10 +148493,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 449.5868
-        },
         {
           "d": "2024-12-23",
           "c": 445.4546
@@ -150745,10 +150473,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 788
-        },
-        {
           "d": "2024-12-23",
           "c": 819
         },
@@ -152728,10 +152452,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 285.5
-        },
-        {
           "d": "2024-12-23",
           "c": 300.5
         },
@@ -154710,10 +154430,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 17.5
-        },
         {
           "d": "2024-12-23",
           "c": 17.35
@@ -156741,10 +156457,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 596
-        },
-        {
           "d": "2024-12-23",
           "c": 608
         },
@@ -158723,10 +158435,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 78.1
-        },
         {
           "d": "2024-12-23",
           "c": 78.7
@@ -160753,10 +160461,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 230.5
-        },
         {
           "d": "2024-12-23",
           "c": 231
@@ -162831,10 +162535,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 121.5
-        },
-        {
           "d": "2024-12-23",
           "c": 124.5
         },
@@ -164908,10 +164608,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 1075
-        },
-        {
           "d": "2024-12-23",
           "c": 1070
         },
@@ -166890,10 +166586,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 388.5
-        },
         {
           "d": "2024-12-23",
           "c": 389
@@ -169015,10 +168707,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 600
-        },
-        {
           "d": "2024-12-23",
           "c": 615
         },
@@ -170997,10 +170685,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 271
-        },
         {
           "d": "2024-12-23",
           "c": 277
@@ -172981,10 +172665,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 59.7521
-        },
-        {
           "d": "2024-12-23",
           "c": 59.6694
         },
@@ -174931,13 +174611,13 @@
       "forwardPE": 30.019817,
       "fiftyTwoWeekHigh": 776,
       "fiftyTwoWeekLow": 274.5,
-      "targetMean": 731.2353,
+      "targetMean": 726.9375,
       "targetHigh": 830,
       "targetLow": 405,
       "targetMedian": 750,
-      "recommendationMean": 1.64706,
+      "recommendationMean": 1.6875,
       "recommendationKey": "buy",
-      "numberOfAnalystOpinions": 17,
+      "numberOfAnalystOpinions": 16,
       "profitMargin": 0.17728001,
       "grossMargin": 0.3804,
       "operatingMargin": 0.19058001,
@@ -174963,10 +174643,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 339
-        },
         {
           "d": "2024-12-23",
           "c": 351.5
@@ -176947,10 +176623,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 291
-        },
-        {
           "d": "2024-12-23",
           "c": 293.5
         },
@@ -178929,10 +178601,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 141
-        },
         {
           "d": "2024-12-23",
           "c": 138.5
@@ -180913,10 +180581,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 54.3
-        },
-        {
           "d": "2024-12-23",
           "c": 54
         },
@@ -182896,10 +182560,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 139
-        },
-        {
           "d": "2024-12-23",
           "c": 137.5
         },
@@ -184878,10 +184538,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 89
-        },
         {
           "d": "2024-12-23",
           "c": 90.3
@@ -186909,10 +186565,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 77.7
-        },
-        {
           "d": "2024-12-23",
           "c": 78.5
         },
@@ -188892,10 +188544,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 2515
-        },
-        {
           "d": "2024-12-23",
           "c": 2550
         },
@@ -190874,10 +190522,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 471.5
-        },
         {
           "d": "2024-12-23",
           "c": 472.5
@@ -192952,10 +192596,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 255.5
-        },
-        {
           "d": "2024-12-23",
           "c": 259
         },
@@ -194934,10 +194574,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 578
-        },
         {
           "d": "2024-12-23",
           "c": 618
@@ -196965,10 +196601,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 138.5
-        },
-        {
           "d": "2024-12-23",
           "c": 143.5
         },
@@ -198995,10 +198627,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 31.4
-        },
-        {
           "d": "2024-12-23",
           "c": 32.1
         },
@@ -200977,10 +200605,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 14.3
-        },
         {
           "d": "2024-12-23",
           "c": 15
@@ -202961,10 +202585,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 236.5
-        },
-        {
           "d": "2024-12-23",
           "c": 243.5
         },
@@ -204903,8 +204523,8 @@
       "currency": "USD",
       "price": 452.15,
       "previousClose": 439.2,
-      "change": 12.949982,
-      "changePercent": 2.9485385,
+      "change": 12.95,
+      "changePercent": 2.94854,
       "priceAsOf": null,
       "marketCap": 3357753737216,
       "trailingPE": 23.598642,
@@ -204943,10 +204563,6 @@
       "insiderNetTxnCount": 5,
       "insiderNetShares": 123720,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 436.6
-        },
         {
           "d": "2024-12-23",
           "c": 435.25
@@ -206954,8 +206570,8 @@
       "changePercent": 0.9181111,
       "priceAsOf": null,
       "marketCap": 3472931946496,
-      "trailingPE": 14.751436,
-      "forwardPE": 18.334946,
+      "trailingPE": 14.614071,
+      "forwardPE": 18.345425,
       "fiftyTwoWeekHigh": 408.61,
       "fiftyTwoWeekLow": 259,
       "targetMean": 391.43307,
@@ -206990,10 +206606,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 191.41
-        },
         {
           "d": "2024-12-23",
           "c": 194.63
@@ -209038,10 +208650,6 @@
       "insiderNetShares": -1353610,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 224.92
-        },
-        {
           "d": "2024-12-23",
           "c": 225.06
         },
@@ -211044,8 +210652,8 @@
       "currency": "USD",
       "price": 712.46,
       "previousClose": 703.8,
-      "change": 8.660034,
-      "changePercent": 1.230468,
+      "change": 8.66003,
+      "changePercent": 1.23047,
       "priceAsOf": null,
       "marketCap": 1821219618816,
       "trailingPE": 24.307747,
@@ -211084,10 +210692,6 @@
       "insiderNetTxnCount": -39,
       "insiderNetShares": -214387,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 585.25
-        },
         {
           "d": "2024-12-23",
           "c": 599.85
@@ -213132,10 +212736,6 @@
       "insiderNetShares": -11075,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 169.66
-        },
-        {
           "d": "2024-12-23",
           "c": 169.14
         },
@@ -215142,8 +214742,8 @@
       "changePercent": 1.28373,
       "priceAsOf": null,
       "marketCap": 220886269952,
-      "trailingPE": 14.934655,
-      "forwardPE": 10.185012,
+      "trailingPE": 14.748126,
+      "forwardPE": 10.141692,
       "fiftyTwoWeekHigh": 595.51,
       "fiftyTwoWeekLow": 110.22,
       "targetMean": 474.65384,
@@ -215178,10 +214778,6 @@
       "insiderNetTxnCount": -65,
       "insiderNetShares": -1899259,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 115.77
-        },
         {
           "d": "2024-12-23",
           "c": 118.82
@@ -217226,10 +216822,6 @@
       "insiderNetShares": 154081,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 21.61
-        },
-        {
           "d": "2024-12-23",
           "c": 21.82
         },
@@ -219232,8 +218824,8 @@
       "currency": "USD",
       "price": 198.07,
       "previousClose": 190.74,
-      "change": 7.330002,
-      "changePercent": 3.8429282,
+      "change": 7.33,
+      "changePercent": 3.84293,
       "priceAsOf": null,
       "marketCap": 38712258560,
       "trailingPE": 24.332924,
@@ -219272,10 +218864,6 @@
       "insiderNetTxnCount": -21,
       "insiderNetShares": -192134,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 118.45
-        },
         {
           "d": "2024-12-23",
           "c": 118.08
@@ -221367,10 +220955,6 @@
       "insiderNetShares": -5284,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 45.5329
-        },
-        {
           "d": "2024-12-23",
           "c": 46.5306
         },
@@ -223373,8 +222957,8 @@
       "currency": "USD",
       "price": 613.57,
       "previousClose": 630.78,
-      "change": -17.210022,
-      "changePercent": -2.7283714,
+      "change": -17.21,
+      "changePercent": -2.72837,
       "priceAsOf": null,
       "marketCap": 140851806208,
       "trailingPE": 32.17462,
@@ -223413,10 +222997,6 @@
       "insiderNetTxnCount": -35,
       "insiderNetShares": -379569,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 87.31
-        },
         {
           "d": "2024-12-23",
           "c": 88.53
@@ -225420,12 +225000,12 @@
       "currency": "USD",
       "price": 92.32,
       "previousClose": 96.55,
-      "change": -4.2300034,
-      "changePercent": -4.381153,
+      "change": -4.23,
+      "changePercent": -4.38115,
       "priceAsOf": null,
       "marketCap": 105089228800,
-      "trailingPE": 5.902813,
-      "forwardPE": 2.602065,
+      "trailingPE": 6.175251,
+      "forwardPE": 2.614005,
       "fiftyTwoWeekHigh": 294.29874,
       "fiftyTwoWeekLow": 28.325,
       "targetMean": 220.44792,
@@ -227367,10 +226947,6 @@
       "insiderNetTxnCount": -9,
       "insiderNetShares": -5336,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 927.22
-        },
         {
           "d": "2024-12-23",
           "c": 939.59
@@ -229415,10 +228991,6 @@
       "insiderNetShares": -200,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 178.57
-        },
-        {
           "d": "2024-12-23",
           "c": 178.47
         },
@@ -231462,10 +231034,6 @@
       "insiderNetShares": 519630,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 124.09
-        },
-        {
           "d": "2024-12-23",
           "c": 123.93
         },
@@ -233472,7 +233040,7 @@
       "changePercent": 0.861524,
       "priceAsOf": null,
       "marketCap": 30087868416,
-      "trailingPE": 19.86759,
+      "trailingPE": 19.69676,
       "forwardPE": 16.735886,
       "fiftyTwoWeekHigh": 951.96,
       "fiftyTwoWeekLow": 579.48,
@@ -233508,10 +233076,6 @@
       "insiderNetTxnCount": 7,
       "insiderNetShares": 41,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 465.82
-        },
         {
           "d": "2024-12-23",
           "c": 463.26
@@ -235523,10 +235087,10 @@
       "forwardPE": 30.290812,
       "fiftyTwoWeekHigh": 788.75,
       "fiftyTwoWeekLow": 408.36,
-      "targetMean": 762.5003,
+      "targetMean": 760.95197,
       "targetHigh": 900,
       "targetLow": 420,
-      "targetMedian": 800,
+      "targetMedian": 785,
       "recommendationMean": 1.4375,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 31,
@@ -235555,10 +235119,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": 0,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 328.41
-        },
         {
           "d": "2024-12-23",
           "c": 327.38
@@ -237603,10 +237163,6 @@
       "insiderNetShares": 2722,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 136.56
-        },
-        {
           "d": "2024-12-23",
           "c": 138.22
         },
@@ -239649,10 +239205,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 1500,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 342.66
-        },
         {
           "d": "2024-12-23",
           "c": 344.92
@@ -241744,10 +241296,6 @@
       "insiderNetShares": -1274,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 426.8
-        },
-        {
           "d": "2024-12-23",
           "c": 425.9
         },
@@ -243790,10 +243338,6 @@
       "insiderNetTxnCount": 1,
       "insiderNetShares": 13002,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 366.04
-        },
         {
           "d": "2024-12-23",
           "c": 365.39
@@ -245838,10 +245382,6 @@
       "insiderNetShares": -662,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 351.38
-        },
-        {
           "d": "2024-12-23",
           "c": 351.13
         },
@@ -247848,8 +247388,8 @@
       "changePercent": 2.23227,
       "priceAsOf": null,
       "marketCap": 13723787264,
-      "trailingPE": 45.88757,
-      "forwardPE": 16.487535,
+      "trailingPE": 44.913128,
+      "forwardPE": 16.482862,
       "fiftyTwoWeekHigh": 296.44,
       "fiftyTwoWeekLow": 136.25,
       "targetMean": 289.22223,
@@ -247884,10 +247424,6 @@
       "insiderNetTxnCount": 0,
       "insiderNetShares": -27303,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 156.26
-        },
         {
           "d": "2024-12-23",
           "c": 154.28
@@ -249895,8 +249431,8 @@
       "changePercent": 2.16309,
       "priceAsOf": null,
       "marketCap": 43700416512,
-      "trailingPE": 31.750399,
-      "forwardPE": 23.76731,
+      "trailingPE": 31.081184,
+      "forwardPE": 23.804583,
       "fiftyTwoWeekHigh": 497.36,
       "fiftyTwoWeekLow": 347.53,
       "targetMean": 441.4,
@@ -249931,10 +249467,6 @@
       "insiderNetTxnCount": 4,
       "insiderNetShares": 3823,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 289.79
-        },
         {
           "d": "2024-12-23",
           "c": 289.21
@@ -251979,10 +251511,6 @@
       "insiderNetShares": 51805,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 15.21
-        },
-        {
           "d": "2024-12-23",
           "c": 15.94
         },
@@ -254022,13 +253550,9 @@
       "shortPercentOfFloat": 0.0511,
       "shortRatio": 1.43,
       "sharesShort": 4605056,
-      "insiderNetTxnCount": -36,
-      "insiderNetShares": -48915,
+      "insiderNetTxnCount": -35,
+      "insiderNetShares": -48789,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 87.38
-        },
         {
           "d": "2024-12-23",
           "c": 87.62
@@ -256069,13 +255593,9 @@
       "shortPercentOfFloat": 0.0349,
       "shortRatio": 2,
       "sharesShort": 8876281,
-      "insiderNetTxnCount": -20,
-      "insiderNetShares": -930431,
+      "insiderNetTxnCount": -19,
+      "insiderNetShares": -878047,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 112.69
-        },
         {
           "d": "2024-12-23",
           "c": 111.58
@@ -258120,10 +257640,6 @@
       "insiderNetShares": -26795,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 211.78
-        },
-        {
           "d": "2024-12-23",
           "c": 214.89
         },
@@ -260166,10 +259682,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 24.61
-        },
         {
           "d": "2024-12-23",
           "c": 25.27
@@ -262214,10 +261726,6 @@
       "insiderNetShares": -12547,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 70.93
-        },
-        {
           "d": "2024-12-23",
           "c": 73.19
         },
@@ -264261,10 +263769,6 @@
       "insiderNetShares": -51745,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 42.88
-        },
-        {
           "d": "2024-12-23",
           "c": 45.87
         },
@@ -266267,8 +265771,8 @@
       "currency": "USD",
       "price": 245.48,
       "previousClose": 255.2,
-      "change": -9.720001,
-      "changePercent": -3.8087778,
+      "change": -9.72,
+      "changePercent": -3.80878,
       "priceAsOf": null,
       "marketCap": 38325501952,
       "trailingPE": 28.216091,
@@ -266307,10 +265811,6 @@
       "insiderNetTxnCount": -12,
       "insiderNetShares": -30320,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 125.95
-        },
         {
           "d": "2024-12-23",
           "c": 128.47
@@ -268355,10 +267855,6 @@
       "insiderNetShares": 101135,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 46.95
-        },
-        {
           "d": "2024-12-23",
           "c": 47.44
         },
@@ -270402,10 +269898,6 @@
       "insiderNetShares": -50780,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 47.31
-        },
-        {
           "d": "2024-12-23",
           "c": 47.5
         },
@@ -272445,13 +271937,9 @@
       "shortPercentOfFloat": 0.0473,
       "shortRatio": 3.41,
       "sharesShort": 16448732,
-      "insiderNetTxnCount": -34,
-      "insiderNetShares": -847805,
+      "insiderNetTxnCount": -33,
+      "insiderNetShares": -845945,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 166.29
-        },
         {
           "d": "2024-12-23",
           "c": 161.44
@@ -274455,8 +273943,8 @@
       "currency": "USD",
       "price": 270.38,
       "previousClose": 269.76,
-      "change": 0.6199951,
-      "changePercent": 0.22983211,
+      "change": 0.619995,
+      "changePercent": 0.229832,
       "priceAsOf": null,
       "marketCap": 21768011776,
       "trailingPE": 181.46309,
@@ -274495,10 +273983,6 @@
       "insiderNetTxnCount": -3,
       "insiderNetShares": -69844,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 245.63
-        },
         {
           "d": "2024-12-23",
           "c": 242.92
@@ -276543,10 +276027,6 @@
       "insiderNetShares": -1359888,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 149.46
-        },
-        {
           "d": "2024-12-23",
           "c": 147.46
         },
@@ -278549,8 +278029,8 @@
       "currency": "USD",
       "price": 204.26,
       "previousClose": 194.8,
-      "change": 9.459991,
-      "changePercent": 4.8562584,
+      "change": 9.45999,
+      "changePercent": 4.85626,
       "priceAsOf": null,
       "marketCap": 492163956736,
       "trailingPE": 137.08725,
@@ -278589,10 +278069,6 @@
       "insiderNetTxnCount": -24,
       "insiderNetShares": -1255323,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 80.55
-        },
         {
           "d": "2024-12-23",
           "c": 80.69
@@ -280604,7 +280080,7 @@
       "forwardPE": 153.7275,
       "fiftyTwoWeekHigh": 286.99,
       "fiftyTwoWeekLow": 85.68,
-      "targetMean": 256.42245,
+      "targetMean": 256.72858,
       "targetHigh": 320,
       "targetLow": 174,
       "targetMedian": 260,
@@ -280633,13 +280109,9 @@
       "shortPercentOfFloat": 0.0293,
       "shortRatio": 2.47,
       "sharesShort": 29702089,
-      "insiderNetTxnCount": -78,
-      "insiderNetShares": -1665672,
+      "insiderNetTxnCount": -75,
+      "insiderNetShares": -1659175,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 90.5725
-        },
         {
           "d": "2024-12-23",
           "c": 90.375
@@ -282643,15 +282115,15 @@
       "currency": "USD",
       "price": 487.45,
       "previousClose": 465.99,
-      "change": 21.460022,
-      "changePercent": 4.6052537,
+      "change": 21.46,
+      "changePercent": 4.60525,
       "priceAsOf": null,
       "marketCap": 400196468736,
       "trailingPE": 812.4166,
       "forwardPE": 98.90996,
       "fiftyTwoWeekHigh": 503.5,
       "fiftyTwoWeekLow": 139.57,
-      "targetMean": 433.59204,
+      "targetMean": 434.14758,
       "targetHigh": 560,
       "targetLow": 190,
       "targetMedian": 431.5,
@@ -282683,10 +282155,6 @@
       "insiderNetTxnCount": -5,
       "insiderNetShares": 379414,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 186.78
-        },
         {
           "d": "2024-12-23",
           "c": 188.22
@@ -284698,7 +284166,7 @@
       "forwardPE": 50.004574,
       "fiftyTwoWeekHigh": 309.58,
       "fiftyTwoWeekLow": 114.625,
-      "targetMean": 259.08563,
+      "targetMean": 260.4959,
       "targetHigh": 340,
       "targetLow": 170,
       "targetMedian": 260,
@@ -284730,10 +284198,6 @@
       "insiderNetTxnCount": -12,
       "insiderNetShares": -2286,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 187.38
-        },
         {
           "d": "2024-12-23",
           "c": 185.94
@@ -286737,15 +286201,15 @@
       "currency": "USD",
       "price": 223.88,
       "previousClose": 212.77,
-      "change": 11.110001,
-      "changePercent": 5.221601,
+      "change": 11.11,
+      "changePercent": 5.2216,
       "priceAsOf": null,
       "marketCap": 39171104768,
       "trailingPE": 121.67391,
       "forwardPE": 50.25906,
       "fiftyTwoWeekHigh": 244.99,
       "fiftyTwoWeekLow": 62.66,
-      "targetMean": 227.44786,
+      "targetMean": 227.5669,
       "targetHigh": 260,
       "targetLow": 177,
       "targetMedian": 230,
@@ -286777,10 +286241,6 @@
       "insiderNetTxnCount": -6,
       "insiderNetShares": -223326,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 83.28
-        },
         {
           "d": "2024-12-23",
           "c": 83.6
@@ -288872,10 +288332,6 @@
       "insiderNetShares": 60915,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 421.06
-        },
-        {
           "d": "2024-12-23",
           "c": 430.6
         },
@@ -290878,8 +290334,8 @@
       "currency": "USD",
       "price": 34.06,
       "previousClose": 32.72,
-      "change": 1.3400002,
-      "changePercent": 4.0953546,
+      "change": 1.34,
+      "changePercent": 4.09535,
       "priceAsOf": null,
       "marketCap": 20649981952,
       "trailingPE": 154.81819,
@@ -290918,10 +290374,6 @@
       "insiderNetTxnCount": -24,
       "insiderNetShares": -77498,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 23.99
-        },
         {
           "d": "2024-12-23",
           "c": 25.53
@@ -292927,8 +292379,8 @@
       "currency": "USD",
       "price": 148.74,
       "previousClose": 148.78,
-      "change": -0.039993286,
-      "changePercent": -0.026880821,
+      "change": -0.0399933,
+      "changePercent": -0.0268808,
       "priceAsOf": null,
       "marketCap": null,
       "trailingPE": 25.70137,
@@ -292967,10 +292419,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 71.6067
-        },
         {
           "d": "2024-12-23",
           "c": 73.7733
@@ -294974,8 +294422,8 @@
       "currency": "USD",
       "price": 470.61,
       "previousClose": 468.28,
-      "change": 2.3299866,
-      "changePercent": 0.49756268,
+      "change": 2.32999,
+      "changePercent": 0.497563,
       "priceAsOf": null,
       "marketCap": null,
       "trailingPE": 25.409004,
@@ -295014,10 +294462,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 242.71
-        },
         {
           "d": "2024-12-23",
           "c": 249.22
@@ -297062,10 +296506,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 5930.8501
-        },
-        {
           "d": "2024-12-23",
           "c": 5974.0698
         },
@@ -299109,10 +298549,6 @@
       "insiderNetShares": null,
       "history": [
         {
-          "d": "2024-12-20",
-          "c": 48.15
-        },
-        {
           "d": "2024-12-23",
           "c": 49.3125
         },
@@ -301095,10 +300531,6 @@
       "insiderNetTxnCount": null,
       "insiderNetShares": null,
       "history": [
-        {
-          "d": "2024-12-20",
-          "c": 22510.25
-        },
         {
           "d": "2024-12-23",
           "c": 23104.5391
